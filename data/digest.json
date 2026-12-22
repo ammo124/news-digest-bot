@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-22T07:00:00+01:00",
+  "date": "2026-12-22",
+  "topics": [
+    {
+      "id": "finance",
+      "title": "Finance",
+      "emoji": "💰",
+      "headline": "Sample: Markets steady ahead of central bank decisions",
+      "items": [
+        {
+          "title": "Sample: Stocks edge higher as investors await rate decisions",
+          "summary": "This is placeholder data. The first real run of the bot will replace it.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/markets/"
+        }
+      ]
+    },
+    {
+      "id": "hacking",
+      "title": "Hacking & Cyber",
+      "emoji": "🛡️",
+      "headline": "Sample: New critical vulnerability patched in popular software",
+      "items": [
+        {
+          "title": "Sample: Vendor ships emergency patch for actively exploited bug",
+          "summary": "This is placeholder data. The first real run of the bot will replace it.",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/"
+        }
+      ]
+    },
+    {
+      "id": "war",
+      "title": "War & Conflict",
+      "emoji": "⚔️",
+      "headline": "Sample: Diplomatic talks continue amid ongoing conflicts",
+      "items": [
+        {
+          "title": "Sample: Negotiators meet for new round of ceasefire talks",
+          "summary": "This is placeholder data. The first real run of the bot will replace it.",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/world"
+        }
+      ]
+    }
+  ]
+}

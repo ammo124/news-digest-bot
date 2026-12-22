@@ -1,0 +1,52 @@
+name: Daily news digest
+
+on:
+  schedule:
+    # GitHub cron is UTC-only. 04:45 UTC = 06:45 in Swedish summer time,
+    # 05:45 UTC = 06:45 in Swedish winter time. The script skips the run for
+    # the wrong season, prepares the digest and sends it at exactly 07:00.
+    - cron: "45 4 * * *"
+    - cron: "45 5 * * *"
+  workflow_dispatch: {}  # "Run workflow" button for a manual digest
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: bot/requirements.txt
+
+      - run: pip install -r bot/requirements.txt
+
+      - name: Build and send digest
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SUMMARY_LANGUAGE: ${{ vars.SUMMARY_LANGUAGE || 'English' }}
+          SCHEDULE_CRON: ${{ github.event.schedule }}
+        run: python bot/digest.py
+
+      - name: Publish digest.json for the Android widget
+        run: |
+          if git diff --quiet -- data/digest.json; then
+            echo "No new digest to publish."; exit 0
+          fi
+          git config user.name "news-digest-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/digest.json
+          git commit -m "Digest $(TZ=Europe/Stockholm date +%F)"
+          git push
