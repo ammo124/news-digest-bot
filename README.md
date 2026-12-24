@@ -1,6 +1,6 @@
 # 🗞️ News Digest Bot
 
-Every morning at **07:00 Sweden time** this bot:
+Every morning at **07:00 Eu time** this bot:
 
 1. Reads fresh news from RSS feeds (finance, hacking/cyber, war/conflict).
 2. Uses Gemini to pick and summarise the most important stories per topic.
