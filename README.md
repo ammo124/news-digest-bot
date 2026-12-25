@@ -24,7 +24,7 @@ Optional repository *variable* `SUMMARY_LANGUAGE` (e.g. `Swedish`) changes the s
 ## Everyday use
 
 - **Get a digest right now:** Actions tab → *Daily news digest* → *Run workflow*.
-- **Change news sources:** edit the `TOPICS` dict in [`bot/digest.py`](bot/digest.py).
+- **Change news sources:** edit `"feeds"` (RSS URLs) or `"telegram_channels"` (public `t.me/...` channels) in `TOPICS` inside [`bot/digest.py`](bot/digest.py).
 - **Run locally:** `pip install -r bot/requirements.txt && DRY_RUN=1 GEMINI_API_KEY=... python bot/digest.py`
 
 ## Timing

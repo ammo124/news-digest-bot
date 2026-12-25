@@ -43,6 +43,8 @@ CRON_SUMMER = "45 4 * * *"
 CRON_WINTER = "45 5 * * *"
 
 # Edit these lists to change the news sources.
+# Each topic supports both RSS URLs ("feeds") and public Telegram channels
+# ("telegram_channels" — accepts "GeoPWatch", "@GeoPWatch", or "https://t.me/GeoPWatch").
 TOPICS = {
     "finance": {
         "title": "Finance",
@@ -54,6 +56,9 @@ TOPICS = {
             "https://feeds.bbci.co.uk/news/business/rss.xml",
             "https://www.investing.com/rss/news.rss",
             "https://www.ft.com/rss/home",
+        ],
+        "telegram_channels": [
+            # Add public finance channels here, e.g. "https://t.me/channelname"
         ],
     },
     "hacking": {
@@ -67,6 +72,12 @@ TOPICS = {
             "https://therecord.media/feed",
             "https://www.securityweek.com/feed/",
         ],
+        "telegram_channels": [
+            "bleepingcomputer",   # BleepingComputer
+            "vxunderground",      # vx-underground (malware & threat intel)
+            "ctinow",             # Cyber Threat Intelligence
+            "DarkFeedNews",       # DARKFEED (breaches & threat alerts)
+        ],
     },
     "war": {
         "title": "War & Conflict",
@@ -78,6 +89,13 @@ TOPICS = {
             "https://www.theguardian.com/world/rss",
             "https://www.defensenews.com/arc/outboundfeeds/rss/",
             "https://kyivindependent.com/news-archive/rss/",
+        ],
+        "telegram_channels": [
+            "GeoPWatch",          # Geopolitics Watch
+            "clashreport",        # Clash Report
+            "WarMonitors",        # War Monitor
+            "liveuamap",          # Liveuamap
+            "wartranslated",      # WarTranslated
         ],
     },
 }
@@ -188,13 +206,80 @@ def fetch_feed(url: str) -> list[dict]:
     return items
 
 
+def normalize_channel(ref: str) -> str:
+    """Accept 'GeoPWatch', '@GeoPWatch', 'https://t.me/GeoPWatch', or 'https://t.me/s/GeoPWatch'."""
+    s = ref.strip().rstrip("/")
+    s = re.sub(r"^https?://(www\.)?(t\.me|telegram\.me)/(s/)?", "", s)
+    return s.lstrip("@").split("/")[0].split("?")[0]
+
+
+def fetch_telegram_channel(ref: str) -> list[dict]:
+    channel = normalize_channel(ref)
+    if not channel:
+        return []
+    url = f"https://t.me/s/{channel}"
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=20)
+        resp.raise_for_status()
+        body = resp.text
+    except Exception as exc:  # noqa: BLE001
+        log(f"WARN telegram channel failed @{channel}: {exc}")
+        return []
+
+    title_m = re.search(r'tgme_channel_info_header_title"><span[^>]*>(.*?)</span>', body, re.S)
+    ch_name = clean(title_m.group(1), 60) if title_m else f"@{channel}"
+    ch_name = (re.split(r"\s*[|—]\s*", ch_name)[0].strip() or ch_name)[:32]
+    source = f"{ch_name} (Telegram)"
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=MAX_AGE_HOURS)
+
+    items = []
+    for block in re.split(r'(?=<div class="tgme_widget_message_wrap)', body)[1:]:
+        post_m = re.search(r'data-post="([^"]+)"', block)
+        time_m = re.search(r'<time datetime="([^"]+)"', block)
+        if not post_m or not time_m:
+            continue
+        try:
+            when = dt.datetime.fromisoformat(time_m.group(1).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if when < cutoff:
+            continue
+        txts = re.findall(
+            r'<div class="tgme_widget_message_text js-message_text"[^>]*>(.*?)</div>',
+            block,
+            re.S,
+        )
+        if not txts:
+            continue
+        raw = re.sub(r"<br\s*/?>", "\n", txts[-1])
+        text = html.unescape(re.sub(r"<[^>]+>", "", raw))
+        lines = [re.sub(r"\s+", " ", ln).strip() for ln in text.splitlines() if ln.strip()]
+        full = " ".join(lines)
+        if len(full) < 35:
+            continue
+        title = lines[0][:180]
+        rest = " ".join(lines[1:])[:320] if len(lines) > 1 else full[len(title):].strip()[:320]
+        items.append({
+            "title": title,
+            "summary": rest or full[:320],
+            "source": source,
+            "url": f"https://t.me/{post_m.group(1)}",
+        })
+
+    items = items[-MAX_ITEMS_PER_FEED:]
+    log(f"{len(items):3d} fresh items from {source}")
+    return items
+
+
 def collect() -> dict[str, list[dict]]:
     result: dict[str, list[dict]] = {}
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    with ThreadPoolExecutor(max_workers=10) as pool:
         for topic_id, topic in TOPICS.items():
             seen, articles = set(), []
-            for items in pool.map(fetch_feed, topic["feeds"]):
-                for item in items:
+            futures = [pool.submit(fetch_feed, u) for u in topic.get("feeds", [])]
+            futures += [pool.submit(fetch_telegram_channel, c) for c in topic.get("telegram_channels", [])]
+            for fut in futures:
+                for item in fut.result():
                     key = item["title"].lower()[:80]
                     if key not in seen:
                         seen.add(key)
