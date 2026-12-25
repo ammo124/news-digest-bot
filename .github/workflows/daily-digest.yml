@@ -7,7 +7,15 @@ on:
     # the wrong season, prepares the digest and sends it at exactly 07:00.
     - cron: "45 4 * * *"
     - cron: "45 5 * * *"
-  workflow_dispatch: {}  # "Run workflow" button for a manual digest
+  # "Run workflow" button for a manual digest. External schedulers (e.g.
+  # cron-job.org at 06:50 Europe/Stockholm) call this with scheduled=true for
+  # exact timing; the GitHub crons above then act as a late fallback.
+  workflow_dispatch:
+    inputs:
+      scheduled:
+        description: "Treat as the daily scheduled run (skip if already sent today, send at 07:00)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,6 +46,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SUMMARY_LANGUAGE: ${{ vars.SUMMARY_LANGUAGE || 'English' }}
           SCHEDULE_CRON: ${{ github.event.schedule }}
+          SCHEDULED_DISPATCH: ${{ inputs.scheduled }}
         run: python bot/digest.py
 
       - name: Publish digest.json for the Android widget

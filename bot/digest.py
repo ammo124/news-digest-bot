@@ -109,21 +109,37 @@ def log(msg: str) -> None:
 
 # ---------------------------------------------------------------- schedule
 
-def check_schedule() -> bool:
-    """Return True if this run should proceed, and sleep until 07:00 if early."""
-    cron = os.environ.get("SCHEDULE_CRON", "").strip()
-    if not cron:  # manual run / local run
-        return True
-    now = dt.datetime.now(TZ)
-    is_summer = bool(now.dst())
-    if (cron == CRON_SUMMER) != is_summer:
-        log(f"Skipping: cron '{cron}' is for the other season (summer time={is_summer}).")
+def already_sent_today() -> bool:
+    try:
+        return json.loads(OUT_FILE.read_text(encoding="utf-8")).get("date") == dt.datetime.now(TZ).date().isoformat()
+    except (OSError, ValueError):
         return False
+
+
+def is_scheduled() -> bool:
+    """GitHub cron run, or an external exact-time trigger (workflow_dispatch with scheduled=true)."""
+    return bool(os.environ.get("SCHEDULE_CRON")) or os.environ.get("SCHEDULED_DISPATCH") == "true"
+
+
+def check_schedule() -> bool:
+    """Return True if this run should proceed."""
+    if not is_scheduled():  # manual run / local run: always send
+        return True
+    if already_sent_today():
+        log("Skipping: today's digest was already sent.")
+        return False
+    cron = os.environ.get("SCHEDULE_CRON", "").strip()
+    if cron:
+        is_summer = bool(dt.datetime.now(TZ).dst())
+        if (cron == CRON_SUMMER) != is_summer:
+            log(f"Skipping: cron '{cron}' is for the other season (summer time={is_summer}).")
+            return False
     return True
 
 
 def wait_until_send_time() -> None:
-    if not os.environ.get("SCHEDULE_CRON"):
+    """If the digest is ready before 07:00, hold it until exactly 07:00 Sweden time."""
+    if not is_scheduled():
         return
     now = dt.datetime.now(TZ)
     target = dt.datetime.combine(now.date(), SEND_AT, tzinfo=TZ)

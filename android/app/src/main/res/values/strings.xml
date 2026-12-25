@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">News Digest</string>
+    <string name="widget_name">News Digest</string>
+    <string name="widget_description">Today\'s most important finance, hacking and war news</string>
+</resources>

@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="250dp"
+    android:height="120dp"
+    android:viewportWidth="250"
+    android:viewportHeight="120">
+    <!-- Card background -->
+    <path
+        android:fillColor="#FF1F2937"
+        android:pathData="M20,0 L230,0 Q250,0 250,20 L250,100 Q250,120 230,120 L20,120 Q0,120 0,100 L0,20 Q0,0 20,0 Z" />
+    <!-- Header accent bar -->
+    <path
+        android:fillColor="#FF60A5FA"
+        android:pathData="M18,16 L120,16 Q124,16 124,20 L124,24 Q124,28 120,28 L18,28 Q14,28 14,24 L14,20 Q14,16 18,16 Z" />
+    <!-- Row 1 (Finance) -->
+    <path android:fillColor="#FFFBBF24" android:pathData="M20,44 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#FFE5E7EB" android:pathData="M34,40 L226,40 Q230,40 230,44 L230,44 Q230,48 226,48 L34,48 Q30,48 30,44 L30,44 Q30,40 34,40 Z" />
+    <!-- Row 2 (Hacking) -->
+    <path android:fillColor="#FF34D399" android:pathData="M20,68 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#FFE5E7EB" android:pathData="M34,64 L210,64 Q214,64 214,68 L214,68 Q214,72 210,72 L34,72 Q30,72 30,68 L30,68 Q30,64 34,64 Z" />
+    <!-- Row 3 (War) -->
+    <path android:fillColor="#FFF87171" android:pathData="M20,92 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#FFE5E7EB" android:pathData="M34,88 L220,88 Q224,88 224,92 L224,92 Q224,96 220,96 L34,96 Q30,96 30,92 L30,92 Q30,88 34,88 Z" />
+</vector>
