@@ -84,6 +84,24 @@ TOPICS = {
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; NewsDigestBot/1.0)"}
 
+# Display names per feed domain (falls back to the feed's own title).
+SOURCE_NAMES = {
+    "cnbc.com": "CNBC",
+    "content.dowjones.io": "MarketWatch",
+    "bbci.co.uk": "BBC",
+    "investing.com": "Investing.com",
+    "ft.com": "Financial Times",
+    "feedburner.com": "The Hacker News",
+    "darkreading.com": "Dark Reading",
+    "krebsonsecurity.com": "Krebs on Security",
+    "therecord.media": "The Record",
+    "securityweek.com": "SecurityWeek",
+    "aljazeera.com": "Al Jazeera",
+    "theguardian.com": "The Guardian",
+    "defensenews.com": "Defense News",
+    "kyivindependent.com": "Kyiv Independent",
+}
+
 
 def log(msg: str) -> None:
     print(f"[{dt.datetime.now(TZ):%H:%M:%S}] {msg}", flush=True)
@@ -131,7 +149,8 @@ def fetch_feed(url: str) -> list[dict]:
     except Exception as exc:  # noqa: BLE001 - one bad feed must not stop the digest
         log(f"WARN feed failed {url}: {exc}")
         return []
-    source = clean(feed.feed.get("title", ""), 60) or url.split("/")[2]
+    domain = url.split("/")[2].removeprefix("www.").removeprefix("feeds.")
+    source = SOURCE_NAMES.get(domain) or clean(feed.feed.get("title", ""), 40) or domain
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=MAX_AGE_HOURS)
     items = []
     for entry in feed.entries[:MAX_ITEMS_PER_FEED]:
@@ -229,20 +248,24 @@ Be factual and neutral; only use information from the articles. Write in {langua
 {chr(10).join(blocks)}
 """
     client = genai.Client()
-    model = os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
+    primary = os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
+    # Fall back to lighter models if the primary one is overloaded (HTTP 503).
+    models = [primary] + [m for m in ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite") if m != primary]
     last_exc: Exception | None = None
-    for attempt in range(3):
+    for attempt in range(6):
+        model = models[attempt % len(models)]
         try:
             interaction = client.interactions.create(
                 model=model,
                 input=prompt,
                 response_format={"type": "text", "mime_type": "application/json", "schema": SCHEMA},
             )
+            log(f"Summarised with {model}")
             return json.loads(interaction.output_text)
         except Exception as exc:  # noqa: BLE001
             last_exc = exc
-            log(f"WARN Gemini attempt {attempt + 1} failed: {exc}")
-            time.sleep(10 * (attempt + 1))
+            log(f"WARN Gemini attempt {attempt + 1} ({model}) failed: {str(exc)[:200]}")
+            time.sleep(5 * (attempt + 1))
     raise RuntimeError(f"Gemini failed: {last_exc}")
 
 
@@ -281,13 +304,13 @@ def to_telegram_messages(digest: dict) -> list[str]:
     date = dt.date.fromisoformat(digest["date"]).strftime("%A %d %B %Y")
     parts = [f"🗞️ <b>Morning briefing</b> — {html.escape(date)}"]
     for topic in digest["topics"]:
-        lines = [f"\n{topic['emoji']} <b>{html.escape(topic['title'].upper())}</b>"]
+        lines = [f"\n{topic['emoji']} <b>{html.escape(topic['title'].upper(), quote=False)}</b>"]
         if not topic["items"]:
             lines.append("<i>No major news.</i>")
         for it in topic["items"]:
             lines.append(
-                f"• <a href=\"{html.escape(it['url'], quote=True)}\"><b>{html.escape(it['title'])}</b></a>\n"
-                f"  {html.escape(it['summary'])} <i>({html.escape(it['source'])})</i>"
+                f"• <a href=\"{html.escape(it['url'], quote=True)}\"><b>{html.escape(it['title'], quote=False)}</b></a>\n"
+                f"  {html.escape(it['summary'], quote=False)} <i>({html.escape(it['source'], quote=False)})</i>"
             )
         parts.append("\n".join(lines))
 
