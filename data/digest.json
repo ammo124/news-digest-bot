@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-25T19:54:46+01:00",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T13:00:51+01:00",
+  "date": "2026-12-26",
   "topics": [
     {
       "id": "finance",
       "title": "Finance",
       "emoji": "💰",
-      "headline": "China warns of supply chain shocks as Trump signs AI chip curbs",
+      "headline": "China warns of global economic chaos over US chip law",
       "items": [
         {
-          "title": "US AI chip curbs on China risk supply chain shocks, Beijing warns",
-          "summary": "President Trump is moving to sign a bill restricting China's access to AI chips despite a trade truce. Beijing's commerce ministry threatened retaliation and warned the curbs could trigger massive disruptions across global supply chains.",
+          "title": "China warns US chip law could trigger global economic chaos",
+          "summary": "China warned of global economic chaos over new U.S. chip legislation, which President Trump acknowledged would likely spark a large-scale trade war. The dispute raises fresh risks for global technology supply chains and international trade.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Sweden's Saab rides Europe's rearmament wave",
+          "summary": "Swedish defence champion Saab is benefiting from Europe's rearmament push as demand grows for its Gripen fighter jet. Its momentum comes as fellow NATO members struggle to develop next-generation combat aircraft.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1"
         },
         {
-          "title": "Wall Street banks forecast gold rebound in 2027 after sell-off",
-          "summary": "Major banks expect gold prices to recover in 2027 following a steep year-end drop. Analysts point to easing US monetary policy alongside steady central bank and ETF buying as key drivers.",
+          "title": "China nears $300bn tax record after crackdown on wealthy",
+          "summary": "China is on course for a $300 billion tax revenue record in 2026 after stepping up tax enforcement against wealthy citizens. Beijing has tightened collection efforts to bolster central government finances.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1"
         },
         {
-          "title": "Copper faces $332B mining investment gap despite falling prices",
-          "summary": "Although copper prices slid to a one-year low in mid-December, analysts estimate $332 billion in new mining investment is required to avert a projected supply shortfall by 2050.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
-        },
-        {
-          "title": "Amazon opens platform to AI shopping agents despite ad risk",
-          "summary": "Amazon is partnering with AI shopping assistant Instinct and holding talks with Meta and OpenAI. The move signals a shift toward agent-led commerce even though it threatens the company's lucrative advertising business.",
+          "title": "South Korean retail investors ride wild stock market boom",
+          "summary": "Millions of South Korean investors have experienced sharp swings of elation and despair amid an extraordinary rally in the world's hottest stock market. The volatility underscores heavy retail exposure to rapid equity gains.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1"
         },
         {
-          "title": "UAE figure divests 49% stake in Trump family's crypto bank",
-          "summary": "A UAE figure known as the 'Spy Sheikh' is giving up his 49% stake in World Liberty Financial, the Trump family's proposed crypto bank. The exit comes as US Democrats prepare to investigate the UAE investment and related policy decisions.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+          "title": "Bitcoin heads for 17% drop in December as rebound stalls",
+          "summary": "Bitcoin slipped after a recent rebound stalled, putting the cryptocurrency on track for a 17% decline in December. The pullback highlights fragile risk appetite in digital asset markets heading into year-end.",
+          "source": "Investing.com",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071"
         }
       ]
     },
@@ -44,37 +44,37 @@
       "id": "hacking",
       "title": "Hacking & Cyber",
       "emoji": "🛡️",
-      "headline": "Google uncovers root-level backdoor in Debian and Ubuntu anacron package",
+      "headline": "Year-old root backdoor uncovered in major Linux distributions",
       "items": [
         {
-          "title": "Root-level backdoor found in Debian and Ubuntu anacron package",
-          "summary": "Google researchers disclosed a supply-chain backdoor inserted in December 2025 into Debian's anacron package, affecting Debian and Ubuntu versions 2.3-46 through 2.3-53. The hidden code can execute a preselected payload with root privileges.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+          "title": "Year-old Anacron root backdoor affects Debian, Ubuntu, and Kali",
+          "summary": "Google security researchers discovered a year-old root backdoor tracked as CVE-2026-159651 in Debian's Anacron packages, affecting Debian, Ubuntu, and Kali Linux. The flaw allows attackers with limited system access to escalate privileges to root.",
+          "source": "BleepingComputer (Telegram)",
+          "url": "https://t.me/BleepingComputer/26381"
         },
         {
-          "title": "Apple fixes zero-click AirDrop PDF flaw in iOS 27.3.1",
-          "summary": "Apple patched CVE-2026-114015, an iOS certificate flaw that let nearby attackers impersonate an iPhone owner via AirDrop and force devices to open PDFs without a tap. The bug bypassed contacts-only AirDrop restrictions.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+          "title": "Actively exploited Apple iOS flaw risks remote code execution",
+          "summary": "An actively exploited SQL injection flaw in MobileBackup, tracked as CVE-2026-145459, affects Apple iOS and iPadOS and carries a risk of arbitrary code execution. Administrators and users are urged to apply vendor mitigations promptly.",
+          "source": "DARKFEED (Telegram)",
+          "url": "https://t.me/DarkfeedNews/6038"
         },
         {
-          "title": "North Korea's Lazarus updates BLINDINGCAN to steal browser passwords",
-          "summary": "Researchers spotted the Lazarus Group using a rewritten BLINDINGCAN backdoor against a target in Japan in November 2026. The updated malware adds capabilities to decrypt saved passwords from Chrome and Edge.",
+          "title": "Nexi breach exposes card data from 42,000 transactions",
+          "summary": "Italian payments group Nexi disclosed a December 10 breach in which unauthorized attackers stole payment data, including some CVVs, from roughly 42,000 transactions. The exposure creates heightened fraud risks for affected cardholders.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+        },
+        {
+          "title": "North Korea's Lazarus deploys updated BLINDINGCAN backdoor",
+          "summary": "Researchers identified a rewritten version of the BLINDINGCAN backdoor used by North Korea's Lazarus Group against a target in Japan in November 2026. The updated malware adds tools capable of decrypting Chrome and Edge passwords.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
         },
         {
-          "title": "Adminer patches critical RCE flaw, but Docker image remains exposed",
-          "summary": "Adminer 6.3.4 fixes a 9.8-rated pre-authentication remote code execution vulnerability in its PostgreSQL connection code. However, the official Adminer Docker image still ships the vulnerable build.",
+          "title": "INTERPOL cyber fraud crackdown seizes $142M globally",
+          "summary": "INTERPOL's five-month Operation HAECHI-VII seized about $142 million in assets and identified 5,760 suspects tied to cyber-enabled financial crime. The sweep marks a major international enforcement effort against online fraud syndicates.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
-        },
-        {
-          "title": "Hackers exploit Coinbase deposit bug to steal corporate funds",
-          "summary": "Attackers exploited a flaw in Coinbase's deposit processing system to steal a small amount of corporate cash. Coinbase said the bug has been patched and confirmed customer accounts and funds were not affected.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
         }
       ]
     },
@@ -82,37 +82,37 @@
       "id": "war",
       "title": "War & Conflict",
       "emoji": "⚔️",
-      "headline": "Ukraine Christmas truce holds on major strikes despite frontline clashes",
+      "headline": "Russia resumes mass strikes on Ukraine after Christmas ceasefire ends",
       "items": [
         {
-          "title": "Ukraine Christmas truce avoids major strikes, Kremlin resists extension",
-          "summary": "Neither Russia nor Ukraine reported major long-range strikes during the second of three short Christmas ceasefires, though Moscow resisted calls to extend it. Both sides traded violation accusations, with Kyiv reporting frontline assaults and deadly local strikes in Kherson.",
-          "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          "title": "Russia hits Kyiv power plant as Christmas truce expires",
+          "summary": "Russia launched ballistic missiles and 73 drones at Ukraine right after a U.S.-brokered 48-hour Christmas ceasefire expired, killing two people, injuring at least 21, and hitting Kyiv's Darnytsia CHP-4 power plant. Two additional holiday pauses remain scheduled, though heavy fighting underscores the truce's fragility.",
+          "source": "Clash Report (Telegram)",
+          "url": "https://t.me/ClashReport/111876"
         },
         {
-          "title": "Finland downs likely Russian Kh-101 cruise missile in its airspace",
-          "summary": "Finland shot down an object highly likely to be an armed Russian Kh-101 cruise missile and summoned Moscow's ambassador. President Alexander Stubb called the breach extremely serious, though officials have no evidence Finland was deliberately targeted.",
+          "title": "Finland downs likely Russian cruise missile in its airspace",
+          "summary": "Finland's air force shot down an object highly likely to be a Russian Kh-101 cruise missile heading toward the Haapajarvi weapons depot. President Alexander Stubb called the incursion extremely serious and exceptional, though Finland does not believe it was deliberate.",
           "source": "Kyiv Independent",
           "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
         },
         {
-          "title": "Trump says Ukraine desperately needs Patriot air-defense missiles",
-          "summary": "US President Donald Trump acknowledged that Ukraine urgently needs Patriot interceptors to defend against attacks. However, he provided no details on how many missiles would be delivered or when they would arrive.",
-          "source": "Kyiv Independent",
-          "url": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/"
+          "title": "Boko Haram kills 56 Chadian soldiers in Lake Chad clash",
+          "summary": "Boko Haram militants killed 56 Chadian soldiers and wounded 145 in an attack on a military patrol near the Lake Chad region, while the army said over 200 fighters were killed. The heavy toll reflects a resurgence of jihadist violence across West Africa.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
         },
         {
-          "title": "Air strike hits Yemen fuel port as fighting escalates in Taiz",
-          "summary": "An air attack killed two people at a fuel port in Yemen while the Saudi-led coalition reported intercepting a Houthi drone headed toward Riyadh. The escalation comes as thousands of families flee clashes in Taiz.",
+          "title": "Sudan calls alleged Ethiopian RSF backing a 'declaration of war'",
+          "summary": "Sudan accused Ethiopia of a declaration of war over alleged cross-border attacks by the Rapid Support Forces, a claim Addis Ababa rejected while calling for a ceasefire. Egypt condemned the border incursion and backed urgent talks ahead of a UN Security Council emergency session.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
         },
         {
-          "title": "Iran uses unofficial routes to export oil despite US naval blockade",
-          "summary": "While the US maintains a naval blockade aimed at halting Iranian crude shipments, Tehran is diversifying its exports and relying on unofficial channels to keep oil moving to buyers.",
+          "title": "US warship spotted near Cuba amid military drills and threats",
+          "summary": "The U.S. warship USS Hershel 'Woody' Williams was seen near Cuban waters days after U.S. military drills close to Guantanamo Bay and fresh threats from President Trump. China condemned Washington's threats toward Havana as tensions mount in the Caribbean.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
         }
       ]
     }
