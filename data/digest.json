@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-26T13:00:51+01:00",
-  "date": "2026-12-26",
+  "generated_at": "2026-12-27T13:09:53+01:00",
+  "date": "2026-12-27",
   "topics": [
     {
       "id": "finance",
       "title": "Finance",
       "emoji": "💰",
-      "headline": "China warns of global economic chaos over US chip law",
+      "headline": "Wall Street value stocks beat growth by widest margin in decades as AI rally unwinds",
       "items": [
         {
-          "title": "China warns US chip law could trigger global economic chaos",
-          "summary": "China warned of global economic chaos over new U.S. chip legislation, which President Trump acknowledged would likely spark a large-scale trade war. The dispute raises fresh risks for global technology supply chains and international trade.",
+          "title": "Value stocks outperform growth as AI rally unwinds",
+          "summary": "Wall Street value stocks have beaten growth stocks by the widest margin in decades as the AI-driven rally has unwound. Investors have shifted toward shares viewed as protection against economic downturns.",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Buffett estate holds nearly 30% of Berkshire voting power",
+          "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of shareholder voting power. The transfer leaves Buffett's children in control of the conglomerate for now.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+        },
+        {
+          "title": "Olam Agri boss warns of US-China split in global food trade",
+          "summary": "The head of major commodity trader Olam Agri warned that emerging American and Chinese trading blocs are reshaping global food markets. This fragmentation could disrupt established international agricultural supply chains.",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Chinese automakers challenge Western brands in UK market",
+          "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery's Jaecoo 7 has topped Britain's new-car sales charts. The dual push highlights growing legal and commercial pressure from Chinese brands on Western automakers.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+        },
+        {
+          "title": "UK Boxing Day retail footfall drops 11% year on year",
+          "summary": "Data from MRI Software shows shopper footfall across all U.K. retail destinations fell 11% on Boxing Day compared with last year. The sharp decline signals continued pressure on traditional brick-and-mortar retail.",
           "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Sweden's Saab rides Europe's rearmament wave",
-          "summary": "Swedish defence champion Saab is benefiting from Europe's rearmament push as demand grows for its Gripen fighter jet. Its momentum comes as fellow NATO members struggle to develop next-generation combat aircraft.",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1"
-        },
-        {
-          "title": "China nears $300bn tax record after crackdown on wealthy",
-          "summary": "China is on course for a $300 billion tax revenue record in 2026 after stepping up tax enforcement against wealthy citizens. Beijing has tightened collection efforts to bolster central government finances.",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1"
-        },
-        {
-          "title": "South Korean retail investors ride wild stock market boom",
-          "summary": "Millions of South Korean investors have experienced sharp swings of elation and despair amid an extraordinary rally in the world's hottest stock market. The volatility underscores heavy retail exposure to rapid equity gains.",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1"
-        },
-        {
-          "title": "Bitcoin heads for 17% drop in December as rebound stalls",
-          "summary": "Bitcoin slipped after a recent rebound stalled, putting the cryptocurrency on track for a 17% decline in December. The pullback highlights fragile risk appetite in digital asset markets heading into year-end.",
-          "source": "Investing.com",
-          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071"
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -44,37 +44,37 @@
       "id": "hacking",
       "title": "Hacking & Cyber",
       "emoji": "🛡️",
-      "headline": "Year-old root backdoor uncovered in major Linux distributions",
+      "headline": "Coinbase confirms Christmas Day exploit after $80M in crypto withdrawals",
       "items": [
         {
-          "title": "Year-old Anacron root backdoor affects Debian, Ubuntu, and Kali",
-          "summary": "Google security researchers discovered a year-old root backdoor tracked as CVE-2026-159651 in Debian's Anacron packages, affecting Debian, Ubuntu, and Kali Linux. The flaw allows attackers with limited system access to escalate privileges to root.",
+          "title": "Coinbase confirms Christmas Day platform exploit",
+          "summary": "Cryptocurrency exchange Coinbase confirmed that attackers exploited a vulnerability on its platform on Christmas Day to steal corporate funds. The disclosure followed reports of more than $86 million in suspicious cryptocurrency withdrawals.",
           "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26381"
+          "url": "https://t.me/BleepingComputer/26383"
         },
         {
-          "title": "Actively exploited Apple iOS flaw risks remote code execution",
-          "summary": "An actively exploited SQL injection flaw in MobileBackup, tracked as CVE-2026-145459, affects Apple iOS and iPadOS and carries a risk of arbitrary code execution. Administrators and users are urged to apply vendor mitigations promptly.",
+          "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+          "summary": "Florida healthcare system Orlando Health confirmed that recent operational disruptions were caused by an ARTEX AI-powered cyberattack. The incident forced the hospital network to take its IT systems offline.",
+          "source": "BleepingComputer (Telegram)",
+          "url": "https://t.me/BleepingComputer/26384"
+        },
+        {
+          "title": "Redwire breach hits North Dakota's largest health insurer",
+          "summary": "Ransomware group Redwire targeted North Dakota's largest health insurer, exposing millions of sensitive health records. The incident underscores how healthcare organizations remain a primary target for extortion attacks.",
           "source": "DARKFEED (Telegram)",
-          "url": "https://t.me/DarkfeedNews/6038"
+          "url": "https://t.me/DarkfeedNews/6057"
         },
         {
-          "title": "Nexi breach exposes card data from 42,000 transactions",
-          "summary": "Italian payments group Nexi disclosed a December 10 breach in which unauthorized attackers stole payment data, including some CVVs, from roughly 42,000 transactions. The exposure creates heightened fraud risks for affected cardholders.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+          "title": "First arrests made in Rs 92.54 crore Bank of Maharashtra fraud",
+          "summary": "Authorities arrested a couple in Pune in connection with a Rs 92.54 crore cyber fraud scheme at the Bank of Maharashtra involving 65,000 bank accounts. Investigators are probing the use of mule accounts and vulnerabilities around transaction controls.",
+          "source": "Cyber Threat Intelligence (Telegram)",
+          "url": "https://t.me/ctinow/262652"
         },
         {
-          "title": "North Korea's Lazarus deploys updated BLINDINGCAN backdoor",
-          "summary": "Researchers identified a rewritten version of the BLINDINGCAN backdoor used by North Korea's Lazarus Group against a target in Japan in November 2026. The updated malware adds tools capable of decrypting Chrome and Edge passwords.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-        },
-        {
-          "title": "INTERPOL cyber fraud crackdown seizes $142M globally",
-          "summary": "INTERPOL's five-month Operation HAECHI-VII seized about $142 million in assets and identified 5,760 suspects tied to cyber-enabled financial crime. The sweep marks a major international enforcement effort against online fraud syndicates.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+          "title": "Kali Linux 2026.4 released with five new security tools",
+          "summary": "The Kali Linux project released version 2026.4, its final update of the year, adding five new tools, the GNOME 51 desktop, and security patches. It also expands Kali NetHunter support for smartwatches used in penetration testing.",
+          "source": "BleepingComputer (Telegram)",
+          "url": "https://t.me/BleepingComputer/26382"
         }
       ]
     },
@@ -82,37 +82,37 @@
       "id": "war",
       "title": "War & Conflict",
       "emoji": "⚔️",
-      "headline": "Russia resumes mass strikes on Ukraine after Christmas ceasefire ends",
+      "headline": "Israel strikes Lebanon's Bekaa Valley after killing top Hezbollah commander",
       "items": [
         {
-          "title": "Russia hits Kyiv power plant as Christmas truce expires",
-          "summary": "Russia launched ballistic missiles and 73 drones at Ukraine right after a U.S.-brokered 48-hour Christmas ceasefire expired, killing two people, injuring at least 21, and hitting Kyiv's Darnytsia CHP-4 power plant. Two additional holiday pauses remain scheduled, though heavy fighting underscores the truce's fragility.",
-          "source": "Clash Report (Telegram)",
-          "url": "https://t.me/ClashReport/111876"
+          "title": "Israel pounds eastern Lebanon after killing Hezbollah chief",
+          "summary": "Israel launched a wave of airstrikes in Lebanon's Bekaa Valley following the assassination of Hezbollah's top military commander near Beirut. Lebanese President Joseph Aoun condemned the attacks as a dangerous escalation and a violation of sovereignty.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
         },
         {
-          "title": "Finland downs likely Russian cruise missile in its airspace",
-          "summary": "Finland's air force shot down an object highly likely to be a Russian Kh-101 cruise missile heading toward the Haapajarvi weapons depot. President Alexander Stubb called the incursion extremely serious and exceptional, though Finland does not believe it was deliberate.",
+          "title": "Russian attacks kill 10 and cut power across six Ukrainian regions",
+          "summary": "Russian overnight strikes on Ukraine's energy infrastructure killed 10 people, injured 36, and left Kyiv and five other regions partially without electricity. Parts of the capital also remained without running water as Moscow kept up pressure on the power grid.",
           "source": "Kyiv Independent",
-          "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
         },
         {
-          "title": "Boko Haram kills 56 Chadian soldiers in Lake Chad clash",
-          "summary": "Boko Haram militants killed 56 Chadian soldiers and wounded 145 in an attack on a military patrol near the Lake Chad region, while the army said over 200 fighters were killed. The heavy toll reflects a resurgence of jihadist violence across West Africa.",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+          "title": "Finland investigates new suspected Russian airspace violation",
+          "summary": "Finland accused Russia of a new airspace violation off its southern coast, just days after downing a suspected missile. Defence officials launched an investigation, highlighting heightened Baltic security tensions.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Sudan calls alleged Ethiopian RSF backing a 'declaration of war'",
-          "summary": "Sudan accused Ethiopia of a declaration of war over alleged cross-border attacks by the Rapid Support Forces, a claim Addis Ababa rejected while calling for a ceasefire. Egypt condemned the border incursion and backed urgent talks ahead of a UN Security Council emergency session.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+          "title": "Ukraine hits Russian missile-parts plant with FP-7 missiles",
+          "summary": "Ukrainian forces struck the Elektrodetal plant in Russia's Bryansk region using a combined attack that included at least two domestic FP-7 ballistic missiles. The facility produces components for Iskander and Kinzhal missiles, armored vehicles, and drones.",
+          "source": "Clash Report (Telegram)",
+          "url": "https://t.me/ClashReport/111944"
         },
         {
-          "title": "US warship spotted near Cuba amid military drills and threats",
-          "summary": "The U.S. warship USS Hershel 'Woody' Williams was seen near Cuban waters days after U.S. military drills close to Guantanamo Bay and fresh threats from President Trump. China condemned Washington's threats toward Havana as tensions mount in the Caribbean.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+          "title": "US military activity near Cuba fuels strike speculation",
+          "summary": "U.S. Ambassador to the UN Mike Waltz described Cuba's regime as shaky amid growing speculation over possible U.S. military action. The remarks coincide with sightings of a U.S. Navy ship off Cuba and extended flight operations at a nearby Florida air base.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
