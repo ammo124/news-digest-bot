@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-27T13:09:53+01:00",
-  "date": "2026-12-27",
+  "generated_at": "2026-12-28T15:57:22+01:00",
+  "date": "2026-12-28",
   "topics": [
     {
       "id": "finance",
       "title": "Finance",
       "emoji": "💰",
-      "headline": "Wall Street value stocks beat growth by widest margin in decades as AI rally unwinds",
+      "headline": "Trump calls Federal Reserve 'most dangerous enemy' in renewed push for lower rates",
       "items": [
         {
-          "title": "Value stocks outperform growth as AI rally unwinds",
-          "summary": "Wall Street value stocks have beaten growth stocks by the widest margin in decades as the AI-driven rally has unwound. Investors have shifted toward shares viewed as protection against economic downturns.",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1"
-        },
-        {
-          "title": "Buffett estate holds nearly 30% of Berkshire voting power",
-          "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of shareholder voting power. The transfer leaves Buffett's children in control of the conglomerate for now.",
+          "title": "Trump labels Federal Reserve 'most dangerous enemy', demands rate cuts",
+          "summary": "President Donald Trump called the Federal Reserve the United States' most dangerous enemy while demanding lower interest rates. The remarks intensify political pressure on the central bank and raise fresh uncertainty around U.S. monetary policy.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
         },
         {
-          "title": "Olam Agri boss warns of US-China split in global food trade",
-          "summary": "The head of major commodity trader Olam Agri warned that emerging American and Chinese trading blocs are reshaping global food markets. This fragmentation could disrupt established international agricultural supply chains.",
+          "title": "Trump lets China AI chip export bill become law without signing",
+          "summary": "Trump reversed an earlier pledge and said he will neither sign nor veto legislation tightening limits on AI chip exports, allowing it to take effect automatically. While warning it could harm U.S.-China ties, the move locks in stricter semiconductor controls.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1"
         },
         {
-          "title": "Chinese automakers challenge Western brands in UK market",
-          "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery's Jaecoo 7 has topped Britain's new-car sales charts. The dual push highlights growing legal and commercial pressure from Chinese brands on Western automakers.",
+          "title": "Trump threatens 50% tariffs on Canadian autos starting Jan. 1",
+          "summary": "Trump warned he could raise tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 amid stalled bilateral trade talks. Steep new duties on North American auto supply chains risk higher costs for manufacturers and consumers.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+          "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
         },
         {
-          "title": "UK Boxing Day retail footfall drops 11% year on year",
-          "summary": "Data from MRI Software shows shopper footfall across all U.K. retail destinations fell 11% on Boxing Day compared with last year. The sharp decline signals continued pressure on traditional brick-and-mortar retail.",
-          "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+          "title": "Tech stocks slide on chip curbs as Wall Street reacts to Cuba strikes",
+          "summary": "U.S. tech shares fell at the start of 2026's final trading week as investors weighed enduring chip export restrictions and the U.S. military strike on Cuba. Persistent export curbs and geopolitical escalation are dampening year-end risk appetite.",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+        },
+        {
+          "title": "Singapore charges Megaspeed over $162M in alleged Nvidia chip smuggling",
+          "summary": "Singaporean prosecutors charged former Nvidia customer Megaspeed with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million in alleged criminal proceeds. It marks the first criminal action against a firm suspected of aiding banned AI chip transfers to China.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
         }
       ]
     },
@@ -44,37 +44,37 @@
       "id": "hacking",
       "title": "Hacking & Cyber",
       "emoji": "🛡️",
-      "headline": "Coinbase confirms Christmas Day exploit after $80M in crypto withdrawals",
+      "headline": "PaperCut urges server disconnects as zero-days face AI-assisted attacks",
       "items": [
         {
-          "title": "Coinbase confirms Christmas Day platform exploit",
-          "summary": "Cryptocurrency exchange Coinbase confirmed that attackers exploited a vulnerability on its platform on Christmas Day to steal corporate funds. The disclosure followed reports of more than $86 million in suspicious cryptocurrency withdrawals.",
-          "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26383"
+          "title": "PaperCut zero-days exploited in AI-assisted attacks ahead of Dec. 28 patch",
+          "summary": "PaperCut warned that zero-day vulnerabilities in its NG and MF print management software are being exploited in AI-assisted attacks. The company urged administrators to disconnect affected servers from the internet until patches arrive on Dec. 28.",
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
         },
         {
-          "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
-          "summary": "Florida healthcare system Orlando Health confirmed that recent operational disruptions were caused by an ARTEX AI-powered cyberattack. The incident forced the hospital network to take its IT systems offline.",
-          "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26384"
-        },
-        {
-          "title": "Redwire breach hits North Dakota's largest health insurer",
-          "summary": "Ransomware group Redwire targeted North Dakota's largest health insurer, exposing millions of sensitive health records. The incident underscores how healthcare organizations remain a primary target for extortion attacks.",
+          "title": "ServiceNow AI Platform code-execution flaw actively exploited in the wild",
+          "summary": "A critical unsafe-reflection vulnerability, tracked as CVE-2026-138442, in the ServiceNow AI Platform allows code execution and is under active exploitation. Organizations running the platform face heightened risk of compromise without urgent mitigation.",
           "source": "DARKFEED (Telegram)",
-          "url": "https://t.me/DarkfeedNews/6057"
+          "url": "https://t.me/DarkfeedNews/6059"
         },
         {
-          "title": "First arrests made in Rs 92.54 crore Bank of Maharashtra fraud",
-          "summary": "Authorities arrested a couple in Pune in connection with a Rs 92.54 crore cyber fraud scheme at the Bank of Maharashtra involving 65,000 bank accounts. Investigators are probing the use of mule accounts and vulnerabilities around transaction controls.",
-          "source": "Cyber Threat Intelligence (Telegram)",
-          "url": "https://t.me/ctinow/262652"
-        },
-        {
-          "title": "Kali Linux 2026.4 released with five new security tools",
-          "summary": "The Kali Linux project released version 2026.4, its final update of the year, adding five new tools, the GNOME 51 desktop, and security patches. It also expands Kali NetHunter support for smartwatches used in penetration testing.",
+          "title": "Vodafone UK breach exposes personal and bank details of up to 25,000 users",
+          "summary": "Telecoms group Vodafone confirmed a cyberattack affecting fewer than 25,000 UK customers, potentially exposing personal data, bank account details, and partial card information. The leak puts affected subscribers at elevated risk of financial fraud and phishing.",
           "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26382"
+          "url": "https://t.me/BleepingComputer/26386"
+        },
+        {
+          "title": "Halo takes hosted PSA platform offline after public no-login exploit",
+          "summary": "Halo shut down its entire hosted HaloPSA platform after researchers published proof-of-concept code for an unauthenticated remote code execution exploit chain. Because managed service providers rely on the tool, the flaw poses broad downstream risk.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        },
+        {
+          "title": "Mistral AI discloses Vibe sandbox breach exposing customer code and secrets",
+          "summary": "French AI firm Mistral AI notified users that an intruder accessed some Vibe cloud sandboxes in early November, potentially exposing source code, files, and session histories. The unresolved exposure highlights security risks in hosted AI coding workspaces.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
         }
       ]
     },
@@ -82,37 +82,37 @@
       "id": "war",
       "title": "War & Conflict",
       "emoji": "⚔️",
-      "headline": "Israel strikes Lebanon's Bekaa Valley after killing top Hezbollah commander",
+      "headline": "U.S. launches airstrikes on Havana military site in major escalation with Cuba",
       "items": [
         {
-          "title": "Israel pounds eastern Lebanon after killing Hezbollah chief",
-          "summary": "Israel launched a wave of airstrikes in Lebanon's Bekaa Valley following the assassination of Hezbollah's top military commander near Beirut. Lebanese President Joseph Aoun condemned the attacks as a dangerous escalation and a violation of sovereignty.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+          "title": "U.S. strikes Havana military facility in major escalation with Cuba",
+          "summary": "The U.S. military carried out a precision airstrike on a drone-making facility in Havana following a year-long pressure campaign by the Trump administration. Calling the attack unjustified, Cuba warned it could respond while Washington threatened heavier strikes, marking the sharpest escalation in decades.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
         },
         {
-          "title": "Russian attacks kill 10 and cut power across six Ukrainian regions",
-          "summary": "Russian overnight strikes on Ukraine's energy infrastructure killed 10 people, injured 36, and left Kyiv and five other regions partially without electricity. Parts of the capital also remained without running water as Moscow kept up pressure on the power grid.",
+          "title": "Ukraine warns of imminent Russian strike involving around 70 missiles",
+          "summary": "Ukraine's General Staff warned that Russia is preparing a large-scale attack of roughly 70 missiles targeting critical and civilian infrastructure within 48 hours. The alert follows deadly strikes across seven oblasts and Moscow ruling out a permanent ceasefire.",
+          "source": "Liveuamap (Telegram)",
+          "url": "https://t.me/liveuamap/12922"
+        },
+        {
+          "title": "Finland confirms fighter jets downed a Russian Kh-101 cruise missile",
+          "summary": "Finnish police confirmed that an unidentified object shot down by Finnish fighter jets on Dec. 23 was a Russian Kh-101 cruise missile. The incident underscores escalating airspace security risks for Nordic countries near Russia's war in Ukraine.",
           "source": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+          "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
         },
         {
-          "title": "Finland investigates new suspected Russian airspace violation",
-          "summary": "Finland accused Russia of a new airspace violation off its southern coast, just days after downing a suspected missile. Defence officials launched an investigation, highlighting heightened Baltic security tensions.",
+          "title": "Zelensky hails strikes on Russia using domestic ballistic missiles",
+          "summary": "President Volodymyr Zelensky praised a strike on Russia carried out solely with Ukrainian-made ballistic and cruise missiles, confirming domestic ballistic systems are now operational. Long-range indigenous weapons give Kyiv greater ability to hit Russian military-industrial targets.",
           "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Ukraine hits Russian missile-parts plant with FP-7 missiles",
-          "summary": "Ukrainian forces struck the Elektrodetal plant in Russia's Bryansk region using a combined attack that included at least two domestic FP-7 ballistic missiles. The facility produces components for Iskander and Kinzhal missiles, armored vehicles, and drones.",
-          "source": "Clash Report (Telegram)",
-          "url": "https://t.me/ClashReport/111944"
-        },
-        {
-          "title": "US military activity near Cuba fuels strike speculation",
-          "summary": "U.S. Ambassador to the UN Mike Waltz described Cuba's regime as shaky amid growing speculation over possible U.S. military action. The remarks coincide with sightings of a U.S. Navy ship off Cuba and extended flight operations at a nearby Florida air base.",
-          "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+          "title": "Gaza death toll reaches 75,000 as strikes continue despite ceasefire",
+          "summary": "The death toll in Gaza has climbed to 75,000 as Israeli attacks persist despite a ceasefire and fuel shortages shut down generators at two hospitals. Ongoing strikes and dwindling fuel supplies threaten further collapse of medical care in the territory.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss"
         }
       ]
     }
