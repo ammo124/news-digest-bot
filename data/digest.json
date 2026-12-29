@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-28T15:57:22+01:00",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T15:00:04+01:00",
+  "date": "2026-12-29",
   "topics": [
     {
       "id": "finance",
       "title": "Finance",
       "emoji": "💰",
-      "headline": "Trump calls Federal Reserve 'most dangerous enemy' in renewed push for lower rates",
+      "headline": "U.S. 10-year Treasury yield tops 5% ahead of Fed minutes",
       "items": [
         {
-          "title": "Trump labels Federal Reserve 'most dangerous enemy', demands rate cuts",
-          "summary": "President Donald Trump called the Federal Reserve the United States' most dangerous enemy while demanding lower interest rates. The remarks intensify political pressure on the central bank and raise fresh uncertainty around U.S. monetary policy.",
+          "title": "U.S. 10-year Treasury yield tops 5% ahead of Fed minutes",
+          "summary": "CNBC and MarketWatch report that the U.S. 10-year Treasury yield rose above 5% ahead of the Federal Reserve's December meeting minutes. Weak Treasury auctions, record deficits, and inflation fears are pressuring global bond markets and testing equity sentiment.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+        },
+        {
+          "title": "Trump criticizes Federal Reserve, demands lower interest rates",
+          "summary": "CNBC reports that U.S. President Donald Trump called the Federal Reserve the country's 'most dangerous enemy' while calling for lower interest rates. The remarks highlight ongoing political pressure on central bank policy as borrowing costs stay elevated.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
         },
         {
-          "title": "Trump lets China AI chip export bill become law without signing",
-          "summary": "Trump reversed an earlier pledge and said he will neither sign nor veto legislation tightening limits on AI chip exports, allowing it to take effect automatically. While warning it could harm U.S.-China ties, the move locks in stricter semiconductor controls.",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1"
-        },
-        {
-          "title": "Trump threatens 50% tariffs on Canadian autos starting Jan. 1",
-          "summary": "Trump warned he could raise tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 amid stalled bilateral trade talks. Steep new duties on North American auto supply chains risk higher costs for manufacturers and consumers.",
+          "title": "Trump threatens 50% tariffs on Canadian autos by January 1",
+          "summary": "According to CNBC, U.S. President Donald Trump warned he could raise tariffs on Canadian vehicles and auto parts to 50% on January 1 amid stalled bilateral trade talks. The potential tariff hike risks disrupting North American automotive supply chains.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
         },
         {
-          "title": "Tech stocks slide on chip curbs as Wall Street reacts to Cuba strikes",
-          "summary": "U.S. tech shares fell at the start of 2026's final trading week as investors weighed enduring chip export restrictions and the U.S. military strike on Cuba. Persistent export curbs and geopolitical escalation are dampening year-end risk appetite.",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+          "title": "European IPOs shrink in 2026 amid geopolitical volatility",
+          "summary": "The Financial Times reports that European initial public offerings declined in 2026, bucking the global trend as geopolitical volatility and turmoil in software and defense deterred listings. Meanwhile, U.S.-based funds captured over three-fifths of global private capital fundraising.",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1"
         },
         {
-          "title": "Singapore charges Megaspeed over $162M in alleged Nvidia chip smuggling",
-          "summary": "Singaporean prosecutors charged former Nvidia customer Megaspeed with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million in alleged criminal proceeds. It marks the first criminal action against a firm suspected of aiding banned AI chip transfers to China.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+          "title": "Chinese stocks face steep annual drop after tech sell-off",
+          "summary": "According to the Financial Times, China's CSI 300 index is on track for its largest annual decline since the pandemic following a severe technology sector sell-off. The slide reflects sustained pressure on Chinese equities throughout 2026.",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1"
         }
       ]
     },
@@ -44,37 +44,37 @@
       "id": "hacking",
       "title": "Hacking & Cyber",
       "emoji": "🛡️",
-      "headline": "PaperCut urges server disconnects as zero-days face AI-assisted attacks",
+      "headline": "Citrix urges credential rotation after cloud breach exposes customer data",
       "items": [
         {
-          "title": "PaperCut zero-days exploited in AI-assisted attacks ahead of Dec. 28 patch",
-          "summary": "PaperCut warned that zero-day vulnerabilities in its NG and MF print management software are being exploited in AI-assisted attacks. The company urged administrators to disconnect affected servers from the internet until patches arrive on Dec. 28.",
-          "source": "SecurityWeek",
-          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
-        },
-        {
-          "title": "ServiceNow AI Platform code-execution flaw actively exploited in the wild",
-          "summary": "A critical unsafe-reflection vulnerability, tracked as CVE-2026-138442, in the ServiceNow AI Platform allows code execution and is under active exploitation. Organizations running the platform face heightened risk of compromise without urgent mitigation.",
-          "source": "DARKFEED (Telegram)",
-          "url": "https://t.me/DarkfeedNews/6059"
-        },
-        {
-          "title": "Vodafone UK breach exposes personal and bank details of up to 25,000 users",
-          "summary": "Telecoms group Vodafone confirmed a cyberattack affecting fewer than 25,000 UK customers, potentially exposing personal data, bank account details, and partial card information. The leak puts affected subscribers at elevated risk of financial fraud and phishing.",
+          "title": "Citrix cloud breach exposes customer credentials and API keys",
+          "summary": "BleepingComputer and SecurityWeek report that an attacker exploited a known Apache Axis vulnerability to breach Citrix's Endpoint Management cloud service and steal customer data. Citrix urged all customers to rotate credentials and API keys used to manage employee devices.",
           "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26386"
+          "url": "https://t.me/BleepingComputer/26395"
         },
         {
-          "title": "Halo takes hosted PSA platform offline after public no-login exploit",
-          "summary": "Halo shut down its entire hosted HaloPSA platform after researchers published proof-of-concept code for an unauthenticated remote code execution exploit chain. Because managed service providers rely on the tool, the flaw poses broad downstream risk.",
+          "title": "CISA warns of active attacks on SonicWall and other flaws",
+          "summary": "The Hacker News reports that CISA added flaws in SonicWall SMA 1000 appliances, Movable Type, and Rocket Terminal Emulator to its Known Exploited Vulnerabilities catalog. U.S. federal agencies have been ordered to secure affected systems by Thursday.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
         },
         {
-          "title": "Mistral AI discloses Vibe sandbox breach exposing customer code and secrets",
-          "summary": "French AI firm Mistral AI notified users that an intruder accessed some Vibe cloud sandboxes in early November, potentially exposing source code, files, and session histories. The unresolved exposure highlights security risks in hosted AI coding workspaces.",
+          "title": "Red Hat pulls Ansible Galaxy offline after token theft breach",
+          "summary": "The Hacker News and SecurityWeek report that attackers exploited a zero-day flaw in Red Hat's Ansible Galaxy registry to execute code and target users' GitHub OAuth tokens and admin credentials. Red Hat took the community automation hub offline while investigating.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+        },
+        {
+          "title": "Japan suspends services after My Number Portal data breach",
+          "summary": "BleepingComputer reports that Japan's Digital Agency suspended some online services following unauthorized access to government application systems. The My Number Portal breach potentially exposed the personal data of 300,000 people.",
+          "source": "BleepingComputer (Telegram)",
+          "url": "https://t.me/BleepingComputer/26394"
+        },
+        {
+          "title": "PaperCut patches chained zero-days exploited for code execution",
+          "summary": "The Hacker News reports that PaperCut released urgent updates for its NG and MF print management software after attackers chained up to four vulnerabilities for remote code execution. The patches fix seven flaws in total affecting internet-facing servers.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
         }
       ]
     },
@@ -82,37 +82,37 @@
       "id": "war",
       "title": "War & Conflict",
       "emoji": "⚔️",
-      "headline": "U.S. launches airstrikes on Havana military site in major escalation with Cuba",
+      "headline": "U.S. strikes targets in Havana as Cuba severs ties and UNSC convenes",
       "items": [
         {
-          "title": "U.S. strikes Havana military facility in major escalation with Cuba",
-          "summary": "The U.S. military carried out a precision airstrike on a drone-making facility in Havana following a year-long pressure campaign by the Trump administration. Calling the attack unjustified, Cuba warned it could respond while Washington threatened heavier strikes, marking the sharpest escalation in decades.",
+          "title": "U.S. jets strike Havana as Cuba places forces on combat readiness",
+          "summary": "Defense News reports that U.S. President Donald Trump and Gen. Dan Caine confirmed F-35A fighter jets struck targets in Havana that Washington described as drone facilities. According to WarTranslated, Cuba severed diplomatic ties with the U.S. and placed its armed forces on full combat readiness.",
+          "source": "Defense News",
+          "url": "https://www.defensenews.com/video/2026/12/28/trump-officials-outline-cuba-strikes/"
+        },
+        {
+          "title": "Allies, U.S. Democrats push back on Cuba strikes as UNSC meets",
+          "summary": "The Guardian and BBC report that UK Prime Minister Andy Burnham said London cannot support the U.S. strikes on Cuba while House Democrats moved to introduce a War Powers Resolution to curb military action. Liveuamap reports that Russia and China requested an emergency UN Security Council meeting.",
           "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
         },
         {
-          "title": "Ukraine warns of imminent Russian strike involving around 70 missiles",
-          "summary": "Ukraine's General Staff warned that Russia is preparing a large-scale attack of roughly 70 missiles targeting critical and civilian infrastructure within 48 hours. The alert follows deadly strikes across seven oblasts and Moscow ruling out a permanent ceasefire.",
-          "source": "Liveuamap (Telegram)",
-          "url": "https://t.me/liveuamap/12922"
-        },
-        {
-          "title": "Finland confirms fighter jets downed a Russian Kh-101 cruise missile",
-          "summary": "Finnish police confirmed that an unidentified object shot down by Finnish fighter jets on Dec. 23 was a Russian Kh-101 cruise missile. The incident underscores escalating airspace security risks for Nordic countries near Russia's war in Ukraine.",
-          "source": "Kyiv Independent",
-          "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
-        },
-        {
-          "title": "Zelensky hails strikes on Russia using domestic ballistic missiles",
-          "summary": "President Volodymyr Zelensky praised a strike on Russia carried out solely with Ukrainian-made ballistic and cruise missiles, confirming domestic ballistic systems are now operational. Long-range indigenous weapons give Kyiv greater ability to hit Russian military-industrial targets.",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "summary": "The BBC and Liveuamap report that Russian President Vladimir Putin acknowledged during a phone call with Finnish President Alexander Stubb that a Russian cruise missile entered Finnish airspace on December 23. Putin attributed the incursion to a technical malfunction.",
           "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Gaza death toll reaches 75,000 as strikes continue despite ceasefire",
-          "summary": "The death toll in Gaza has climbed to 75,000 as Israeli attacks persist despite a ceasefire and fuel shortages shut down generators at two hospitals. Ongoing strikes and dwindling fuel supplies threaten further collapse of medical care in the territory.",
+          "title": "Deadly strikes hit Ukraine ahead of 700-for-700 prisoner swap",
+          "summary": "Al Jazeera and the Kyiv Independent report that Russian strikes killed civilians in Zaporizhzhia, Sumy, and Kharkiv ahead of a planned December 30–31 exchange of 700 prisoners from each side. Ukraine's General Staff also stated its forces struck Russia's Smolensk Aviation Plant.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
+        },
+        {
+          "title": "UN warns of escalating Sudan fighting near Ethiopian border",
+          "summary": "The BBC and Al Jazeera report that the UN humanitarian chief raised alarm over casualties and thousands fleeing as fighting intensifies near Sudan's border with Ethiopia. Sudan's military accused Ethiopia of backing the paramilitary RSF, which reportedly seized border towns.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
