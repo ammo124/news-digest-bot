@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-29T15:00:04+01:00",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30T14:14:36+01:00",
+  "date": "2026-12-30",
   "topics": [
     {
       "id": "finance",
       "title": "Finance",
       "emoji": "💰",
-      "headline": "U.S. 10-year Treasury yield tops 5% ahead of Fed minutes",
+      "headline": "Five tech giants on track for $1.2T capex in 2027, outspending rest of S&P 500",
       "items": [
         {
-          "title": "U.S. 10-year Treasury yield tops 5% ahead of Fed minutes",
-          "summary": "CNBC and MarketWatch report that the U.S. 10-year Treasury yield rose above 5% ahead of the Federal Reserve's December meeting minutes. Weak Treasury auctions, record deficits, and inflation fears are pressuring global bond markets and testing equity sentiment.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
-        },
-        {
-          "title": "Trump criticizes Federal Reserve, demands lower interest rates",
-          "summary": "CNBC reports that U.S. President Donald Trump called the Federal Reserve the country's 'most dangerous enemy' while calling for lower interest rates. The remarks highlight ongoing political pressure on central bank policy as borrowing costs stay elevated.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
-        },
-        {
-          "title": "Trump threatens 50% tariffs on Canadian autos by January 1",
-          "summary": "According to CNBC, U.S. President Donald Trump warned he could raise tariffs on Canadian vehicles and auto parts to 50% on January 1 amid stalled bilateral trade talks. The potential tariff hike risks disrupting North American automotive supply chains.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
-        },
-        {
-          "title": "European IPOs shrink in 2026 amid geopolitical volatility",
-          "summary": "The Financial Times reports that European initial public offerings declined in 2026, bucking the global trend as geopolitical volatility and turmoil in software and defense deterred listings. Meanwhile, U.S.-based funds captured over three-fifths of global private capital fundraising.",
+          "title": "Big Tech capex projected to hit $1.2 trillion in 2027",
+          "summary": "Amazon, Alphabet, Meta, Microsoft, and Oracle are forecast to collectively spend $1.2 trillion in capital expenditure in 2027, exceeding the rest of the S&P 500 combined. The projection underscores how heavily the AI boom is concentrating corporate investment among a handful of tech firms.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1"
         },
         {
-          "title": "Chinese stocks face steep annual drop after tech sell-off",
-          "summary": "According to the Financial Times, China's CSI 300 index is on track for its largest annual decline since the pandemic following a severe technology sector sell-off. The slide reflects sustained pressure on Chinese equities throughout 2026.",
+          "title": "Treasury yields edge higher ahead of Fed minutes",
+          "summary": "US Treasury yields rose Wednesday as investors awaited minutes from the Federal Reserve's December meeting and weighed the possibility of a January rate hike. The Fed's policy signals remain a primary driver for bond and equity pricing entering the new year.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+        },
+        {
+          "title": "Oracle lines up $15.7B in Broadcom chips for OpenAI",
+          "summary": "Oracle is reportedly arranging up to $15.7 billion in custom Broadcom processors to lease to OpenAI. The deal could help OpenAI diversify its compute supply and reduce its reliance on Nvidia for AI inference.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        },
+        {
+          "title": "Chinese stocks head for worst year since 2022",
+          "summary": "China's equity market is on track for its weakest annual performance since 2022, lagging tech-heavy Asian peers lifted by AI gains. The divergence highlights persistent investor caution toward Chinese assets despite the country's AI advances.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+        },
+        {
+          "title": "Biggest hedge funds post banner fundraising year",
+          "summary": "Large hedge funds thrived in a standout fundraising year as institutional investors grew fatigued by slow distributions from private equity. The shift reflects changing capital allocation preferences among major asset owners.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1"
         }
       ]
     },
@@ -44,37 +44,37 @@
       "id": "hacking",
       "title": "Hacking & Cyber",
       "emoji": "🛡️",
-      "headline": "Citrix urges credential rotation after cloud breach exposes customer data",
+      "headline": "Google confirms hackers stole Gemini 4 AI model code in Christmas breach",
       "items": [
         {
-          "title": "Citrix cloud breach exposes customer credentials and API keys",
-          "summary": "BleepingComputer and SecurityWeek report that an attacker exploited a known Apache Axis vulnerability to breach Citrix's Endpoint Management cloud service and steal customer data. Citrix urged all customers to rotate credentials and API keys used to manage employee devices.",
-          "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26395"
-        },
-        {
-          "title": "CISA warns of active attacks on SonicWall and other flaws",
-          "summary": "The Hacker News reports that CISA added flaws in SonicWall SMA 1000 appliances, Movable Type, and Rocket Terminal Emulator to its Known Exploited Vulnerabilities catalog. U.S. federal agencies have been ordered to secure affected systems by Thursday.",
+          "title": "Google confirms theft of Gemini 4 AI model code",
+          "summary": "Google disclosed that an attacker used an employee credential on December 24-25 to breach a standalone cloud testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The incident highlights growing targeting of high-value AI model intellectual property.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
         },
         {
-          "title": "Red Hat pulls Ansible Galaxy offline after token theft breach",
-          "summary": "The Hacker News and SecurityWeek report that attackers exploited a zero-day flaw in Red Hat's Ansible Galaxy registry to execute code and target users' GitHub OAuth tokens and admin credentials. Red Hat took the community automation hub offline while investigating.",
+          "title": "Wyoming declares state of emergency after cyberattacks",
+          "summary": "Wyoming became the fourth US state in December to declare a cyber emergency following four attacks, two believed to be AI-assisted, that disrupted state services and exposed personal data. The wave underscores mounting pressure on public-sector infrastructure.",
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+        },
+        {
+          "title": "Red Hat investigates Ansible Galaxy zero-day breach",
+          "summary": "Red Hat is investigating an attack on its Ansible Galaxy platform after a zero-day flaw allowed code execution during collection imports. The breach exposed API tokens, GitHub tokens, and admin credentials in public logs, posing supply-chain risks for automation users.",
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+        },
+        {
+          "title": "Oscar Health breaches affect 8.1 million people",
+          "summary": "Three separate security incidents at Oscar Health compromised contact details, Social Security numbers, and health insurance information for 8.1 million individuals. The scale makes it one of the largest healthcare data exposures reported.",
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+        },
+        {
+          "title": "P7 stealer infects thousands of iPhones across 90 countries",
+          "summary": "An active malware campaign dubbed P7 infected thousands of iPhones across more than 90 countries in late December by hiding command-and-control addresses inside stolen brand logos. The technique demonstrates increasingly evasive methods targeting mobile devices.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
-        },
-        {
-          "title": "Japan suspends services after My Number Portal data breach",
-          "summary": "BleepingComputer reports that Japan's Digital Agency suspended some online services following unauthorized access to government application systems. The My Number Portal breach potentially exposed the personal data of 300,000 people.",
-          "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26394"
-        },
-        {
-          "title": "PaperCut patches chained zero-days exploited for code execution",
-          "summary": "The Hacker News reports that PaperCut released urgent updates for its NG and MF print management software after attackers chained up to four vulnerabilities for remote code execution. The patches fix seven flaws in total affecting internet-facing servers.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
         }
       ]
     },
@@ -82,37 +82,37 @@
       "id": "war",
       "title": "War & Conflict",
       "emoji": "⚔️",
-      "headline": "U.S. strikes targets in Havana as Cuba severs ties and UNSC convenes",
+      "headline": "Russian strikes kill 8 and cut Ukraine power hours before New Year ceasefire",
       "items": [
         {
-          "title": "U.S. jets strike Havana as Cuba places forces on combat readiness",
-          "summary": "Defense News reports that U.S. President Donald Trump and Gen. Dan Caine confirmed F-35A fighter jets struck targets in Havana that Washington described as drone facilities. According to WarTranslated, Cuba severed diplomatic ties with the U.S. and placed its armed forces on full combat readiness.",
-          "source": "Defense News",
-          "url": "https://www.defensenews.com/video/2026/12/28/trump-officials-outline-cuba-strikes/"
+          "title": "Russian strikes hit Ukrainian grid before ceasefire",
+          "summary": "Russian missile and drone attacks cut electricity, heating, and water across Ukraine hours before a New Year ceasefire, killing eight people and injuring 56. The barrage underscores continued vulnerability of Ukraine's civilian energy infrastructure despite temporary truce efforts.",
+          "source": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
         },
         {
-          "title": "Allies, U.S. Democrats push back on Cuba strikes as UNSC meets",
-          "summary": "The Guardian and BBC report that UK Prime Minister Andy Burnham said London cannot support the U.S. strikes on Cuba while House Democrats moved to introduce a War Powers Resolution to curb military action. Liveuamap reports that Russia and China requested an emergency UN Security Council meeting.",
+          "title": "UN Security Council members condemn US strikes on Cuba",
+          "summary": "The United States faced diplomatic isolation at an emergency UN Security Council meeting as allies and world powers denounced its strikes on Havana as a breach of international law. Critics demanded evidence justifying the military action amid rising regional tensions.",
           "source": "The Guardian",
-          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
         },
         {
-          "title": "Putin admits Russian cruise missile entered Finnish airspace",
-          "summary": "The BBC and Liveuamap report that Russian President Vladimir Putin acknowledged during a phone call with Finnish President Alexander Stubb that a Russian cruise missile entered Finnish airspace on December 23. Putin attributed the incursion to a technical malfunction.",
-          "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+          "title": "Turkey confirms Russian S-400 air-defense system departed",
+          "summary": "Turkey's defense ministry announced that the Russian-made S-400 air-defense system at the center of its F-35 dispute with Washington has left the country. The move removes a major obstacle in US-Turkish defense relations.",
+          "source": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/"
         },
         {
-          "title": "Deadly strikes hit Ukraine ahead of 700-for-700 prisoner swap",
-          "summary": "Al Jazeera and the Kyiv Independent report that Russian strikes killed civilians in Zaporizhzhia, Sumy, and Kharkiv ahead of a planned December 30–31 exchange of 700 prisoners from each side. Ukraine's General Staff also stated its forces struck Russia's Smolensk Aviation Plant.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
+          "title": "China nears completion of South China Sea military runway",
+          "summary": "China is on track to complete a two-mile military runway on Antelope Reef near Vietnam in 2027, according to experts. The base will strengthen Beijing's ability to project air power and assert control over a key strategic waterway.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
         },
         {
-          "title": "UN warns of escalating Sudan fighting near Ethiopian border",
-          "summary": "The BBC and Al Jazeera report that the UN humanitarian chief raised alarm over casualties and thousands fleeing as fighting intensifies near Sudan's border with Ethiopia. Sudan's military accused Ethiopia of backing the paramilitary RSF, which reportedly seized border towns.",
-          "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+          "title": "Tanker struck by projectile in Strait of Hormuz",
+          "summary": "Maritime authority UKMTO reported that an inbound tanker was struck by an unknown projectile in the Strait of Hormuz, though the crew is safe and no environmental impact occurred. The incident highlights persistent security risks in one of the world's busiest oil transit chokepoints.",
+          "source": "Liveuamap (Telegram)",
+          "url": "https://t.me/liveuamap/12950"
         }
       ]
     }
