@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-30T14:14:36+01:00",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-31T14:31:28+01:00",
+  "date": "2026-12-31",
   "topics": [
     {
       "id": "finance",
       "title": "Finance",
       "emoji": "💰",
-      "headline": "Five tech giants on track for $1.2T capex in 2027, outspending rest of S&P 500",
+      "headline": "Fed minutes show officials see more rate hikes ahead, with some open to bigger moves",
       "items": [
         {
-          "title": "Big Tech capex projected to hit $1.2 trillion in 2027",
-          "summary": "Amazon, Alphabet, Meta, Microsoft, and Oracle are forecast to collectively spend $1.2 trillion in capital expenditure in 2027, exceeding the rest of the S&P 500 combined. The projection underscores how heavily the AI boom is concentrating corporate investment among a handful of tech firms.",
+          "title": "Fed officials signal more interest rate hikes ahead",
+          "summary": "Minutes from the Federal Reserve's Dec. 8-9 meeting show officials expect further rate hikes, with some open to larger moves. Continued monetary tightening points to higher borrowing costs for businesses and global markets.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+        },
+        {
+          "title": "Oil prices jump 6% on reports of potential US strikes on Iran",
+          "summary": "Brent and WTI crude futures climbed 6% after reports that President Donald Trump is weighing major new strikes on Iran, putting oil on track for its biggest annual gain in five years. Rising Middle East tensions threaten global energy supplies and add to inflation pressures.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "title": "Copper surges after US imposes 15% tariff on refined imports",
+          "summary": "Copper futures rallied after the U.S. introduced a 15% tariff on refined copper imports starting Jan. 1, with the duty set to rise to 30% in 2028. Higher levies on a core industrial metal increase manufacturing costs and intensify trade friction.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+        },
+        {
+          "title": "Offshore wind developers threaten to delay or cancel European projects",
+          "summary": "Major developers including BP and TotalEnergies are reviewing European offshore wind rights and warning of cancellations or delays after a surge in costs. Potential pullbacks threaten Europe's renewable energy expansion and energy transition goals.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1"
         },
         {
-          "title": "Treasury yields edge higher ahead of Fed minutes",
-          "summary": "US Treasury yields rose Wednesday as investors awaited minutes from the Federal Reserve's December meeting and weighed the possibility of a January rate hike. The Fed's policy signals remain a primary driver for bond and equity pricing entering the new year.",
+          "title": "Crypto theft hits record $10 billion in 2026 as hack losses triple",
+          "summary": "Crypto hack losses more than tripled in 2026 to a record $9.1 billion, bringing total theft to $10 billion, with Binance accounting for most of the losses. The surge underscores ongoing security vulnerabilities across major digital asset platforms.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
-        },
-        {
-          "title": "Oracle lines up $15.7B in Broadcom chips for OpenAI",
-          "summary": "Oracle is reportedly arranging up to $15.7 billion in custom Broadcom processors to lease to OpenAI. The deal could help OpenAI diversify its compute supply and reduce its reliance on Nvidia for AI inference.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-        },
-        {
-          "title": "Chinese stocks head for worst year since 2022",
-          "summary": "China's equity market is on track for its weakest annual performance since 2022, lagging tech-heavy Asian peers lifted by AI gains. The divergence highlights persistent investor caution toward Chinese assets despite the country's AI advances.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
-        },
-        {
-          "title": "Biggest hedge funds post banner fundraising year",
-          "summary": "Large hedge funds thrived in a standout fundraising year as institutional investors grew fatigued by slow distributions from private equity. The shift reflects changing capital allocation preferences among major asset owners.",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1"
+          "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
         }
       ]
     },
@@ -44,37 +44,37 @@
       "id": "hacking",
       "title": "Hacking & Cyber",
       "emoji": "🛡️",
-      "headline": "Google confirms hackers stole Gemini 4 AI model code in Christmas breach",
+      "headline": "At least 18 European banks restrict online services amid cyberattack surge",
       "items": [
         {
-          "title": "Google confirms theft of Gemini 4 AI model code",
-          "summary": "Google disclosed that an attacker used an employee credential on December 24-25 to breach a standalone cloud testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The incident highlights growing targeting of high-value AI model intellectual property.",
+          "title": "European banks limit online services as cyberattacks surge",
+          "summary": "At least 18 banks across six European countries restricted online services over the past two weeks following breaches or as a precaution against AI-enabled cyberattacks. The disruptions highlight growing operational risks to Europe's financial sector.",
+          "source": "The Record",
+          "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+        },
+        {
+          "title": "US agencies urge urgent encryption upgrades after AI discoveries",
+          "summary": "Following mathematical discoveries by AI labs, NIST moved up the deprecation of P-256 and Ed25519 algorithms by eight years to the end of 2027, while the NSA and CISA urged immediate action on three cryptographic systems. Organizations must accelerate post-quantum and cryptographic transitions to keep communications secure.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
         },
         {
-          "title": "Wyoming declares state of emergency after cyberattacks",
-          "summary": "Wyoming became the fourth US state in December to declare a cyber emergency following four attacks, two believed to be AI-assisted, that disrupted state services and exposed personal data. The wave underscores mounting pressure on public-sector infrastructure.",
-          "source": "SecurityWeek",
-          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
-        },
-        {
-          "title": "Red Hat investigates Ansible Galaxy zero-day breach",
-          "summary": "Red Hat is investigating an attack on its Ansible Galaxy platform after a zero-day flaw allowed code execution during collection imports. The breach exposed API tokens, GitHub tokens, and admin credentials in public logs, posing supply-chain risks for automation users.",
-          "source": "SecurityWeek",
-          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
-        },
-        {
-          "title": "Oscar Health breaches affect 8.1 million people",
-          "summary": "Three separate security incidents at Oscar Health compromised contact details, Social Security numbers, and health insurance information for 8.1 million individuals. The scale makes it one of the largest healthcare data exposures reported.",
-          "source": "SecurityWeek",
-          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
-        },
-        {
-          "title": "P7 stealer infects thousands of iPhones across 90 countries",
-          "summary": "An active malware campaign dubbed P7 infected thousands of iPhones across more than 90 countries in late December by hiding command-and-control addresses inside stolen brand logos. The technique demonstrates increasingly evasive methods targeting mobile devices.",
+          "title": "CISA flags 8 actively exploited flaws in VMware, Trellix, and PaperCut",
+          "summary": "CISA added eight vulnerabilities affecting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities catalog due to active exploitation. Organizations using these enterprise systems face immediate risk of compromise without patching.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+          "title": "26-year-old Linux glibc flaw gives local attackers root access",
+          "summary": "A 26-year-old local privilege escalation vulnerability in the GNU C Library (glibc) allows unprivileged local users to gain root access on default installations of major Linux distributions. Because glibc is foundational across Linux systems, the bug poses widespread infrastructure risk.",
+          "source": "BleepingComputer (Telegram)",
+          "url": "https://t.me/BleepingComputer/26406"
+        },
+        {
+          "title": "Apache Software Foundation discloses breach and resets credentials",
+          "summary": "The Apache Software Foundation revealed that attackers accessed internal systems and backups in an early December breach, prompting credential resets. Security incidents at major open-source foundations carry potential supply-chain risks for global software ecosystems.",
+          "source": "BleepingComputer (Telegram)",
+          "url": "https://t.me/BleepingComputer/26408"
         }
       ]
     },
@@ -82,37 +82,37 @@
       "id": "war",
       "title": "War & Conflict",
       "emoji": "⚔️",
-      "headline": "Russian strikes kill 8 and cut Ukraine power hours before New Year ceasefire",
+      "headline": "Iran warns it is 'locked and loaded' as Trump weighs major US strikes",
       "items": [
         {
-          "title": "Russian strikes hit Ukrainian grid before ceasefire",
-          "summary": "Russian missile and drone attacks cut electricity, heating, and water across Ukraine hours before a New Year ceasefire, killing eight people and injuring 56. The barrage underscores continued vulnerability of Ukraine's civilian energy infrastructure despite temporary truce efforts.",
-          "source": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
+          "title": "Iran warns it is ready to respond as US weighs major strikes",
+          "summary": "Iran declared it is 'locked and loaded' following reports that U.S. President Donald Trump discussed resuming major combat operations against the country, pushing oil up over 6%. Renewed U.S. strikes risk sparking a broader military confrontation across the Middle East.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "UN Security Council members condemn US strikes on Cuba",
-          "summary": "The United States faced diplomatic isolation at an emergency UN Security Council meeting as allies and world powers denounced its strikes on Havana as a breach of international law. Critics demanded evidence justifying the military action amid rising regional tensions.",
+          "title": "Russia and Ukraine swap prisoners as New Year ceasefire holds",
+          "summary": "Russia and Ukraine exchanged hundreds more prisoners of war as a New Year truce scheduled to last until Jan. 1 appeared to hold after earlier deadly strikes. The temporary pause enables major prisoner swaps even as broader hostilities remain unresolved.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Cuba vows defiance after US strikes as Americans urged to leave",
+          "summary": "Cuban President Miguel Díaz-Canel vowed never to surrender following U.S. airstrikes in Havana, while the U.S. embassy advised American citizens to consider departing the island. The standoff represents a sharp escalation in U.S.-Cuba military tensions.",
           "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
         },
         {
-          "title": "Turkey confirms Russian S-400 air-defense system departed",
-          "summary": "Turkey's defense ministry announced that the Russian-made S-400 air-defense system at the center of its F-35 dispute with Washington has left the country. The move removes a major obstacle in US-Turkish defense relations.",
+          "title": "Russia restoring WWII-era airfields near Estonian border",
+          "summary": "Estonian Defense Minister Martin Herem warned that Russia is moving to restore World War II-era airfields near the Estonian border and may be building Gulf of Finland naval and air infrastructure. Expanded Russian military staging near the Baltics raises security concerns for NATO's eastern flank.",
+          "source": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says/"
+        },
+        {
+          "title": "Turkey confirms removal of Russian S-400 air-defense systems",
+          "summary": "Turkey's defense ministry announced that the Russian-made S-400 air-defense systems it purchased from Moscow have left the country. Removing the systems clears a key obstacle in Ankara's effort to rejoin the U.S. F-35 fighter jet program.",
           "source": "Defense News",
           "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/"
-        },
-        {
-          "title": "China nears completion of South China Sea military runway",
-          "summary": "China is on track to complete a two-mile military runway on Antelope Reef near Vietnam in 2027, according to experts. The base will strengthen Beijing's ability to project air power and assert control over a key strategic waterway.",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
-        },
-        {
-          "title": "Tanker struck by projectile in Strait of Hormuz",
-          "summary": "Maritime authority UKMTO reported that an inbound tanker was struck by an unknown projectile in the Strait of Hormuz, though the crew is safe and no environmental impact occurred. The incident highlights persistent security risks in one of the world's busiest oil transit chokepoints.",
-          "source": "Liveuamap (Telegram)",
-          "url": "https://t.me/liveuamap/12950"
         }
       ]
     }
