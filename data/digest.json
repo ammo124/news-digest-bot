@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-31T14:31:28+01:00",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01T14:59:34+01:00",
+  "date": "2027-01-01",
   "topics": [
     {
       "id": "finance",
       "title": "Finance",
       "emoji": "💰",
-      "headline": "Fed minutes show officials see more rate hikes ahead, with some open to bigger moves",
+      "headline": "Trump hikes Canadian auto tariffs to 35% in renewed trade war",
       "items": [
         {
-          "title": "Fed officials signal more interest rate hikes ahead",
-          "summary": "Minutes from the Federal Reserve's Dec. 8-9 meeting show officials expect further rate hikes, with some open to larger moves. Continued monetary tightening points to higher borrowing costs for businesses and global markets.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+          "title": "US raises tariffs on Canadian cars and parts to 35%",
+          "summary": "President Donald Trump raised tariffs on Canadian passenger vehicles and auto parts from 25%, drawing a rebuke from Mark Carney. The escalation threatens to deepen North American trade tensions and worsen consumer affordability pressures.",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
         },
         {
-          "title": "Oil prices jump 6% on reports of potential US strikes on Iran",
-          "summary": "Brent and WTI crude futures climbed 6% after reports that President Donald Trump is weighing major new strikes on Iran, putting oil on track for its biggest annual gain in five years. Rising Middle East tensions threaten global energy supplies and add to inflation pressures.",
+          "title": "Oil posts biggest annual gain in five years on Iran strike fears",
+          "summary": "Brent and WTI crude futures climbed following reports that President Trump is considering major new strikes on Iran. Renewed Middle East geopolitical risks are fueling oil market volatility at the start of 2027.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
         },
         {
-          "title": "Copper surges after US imposes 15% tariff on refined imports",
-          "summary": "Copper futures rallied after the U.S. introduced a 15% tariff on refined copper imports starting Jan. 1, with the duty set to rise to 30% in 2028. Higher levies on a core industrial metal increase manufacturing costs and intensify trade friction.",
+          "title": "New York and Illinois AI safety laws take effect for developers",
+          "summary": "AI companies must now rapidly report safety breaches under new legislation taking effect in New York and Illinois. The state measures increase regulatory oversight as the incoming US Congress considers tighter federal rules.",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Copper prices surge after US imposes 15% import tariff",
+          "summary": "Copper futures posted their largest jump since July 2025 after the US enacted a 15% tariff on refined copper imports starting January 1. The duty is scheduled to rise to 30% in 2028, raising cost pressures for metal-reliant industries.",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
         },
         {
-          "title": "Offshore wind developers threaten to delay or cancel European projects",
-          "summary": "Major developers including BP and TotalEnergies are reviewing European offshore wind rights and warning of cancellations or delays after a surge in costs. Potential pullbacks threaten Europe's renewable energy expansion and energy transition goals.",
+          "title": "Economists see major economies withstanding AI job disruption",
+          "summary": "A Financial Times poll shows economists expect large economies to absorb AI-driven labor shifts in 2027, though younger workers face greater vulnerability. Respondents also warned that a pullback in AI investment poses a key risk to global growth.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1"
-        },
-        {
-          "title": "Crypto theft hits record $10 billion in 2026 as hack losses triple",
-          "summary": "Crypto hack losses more than tripled in 2026 to a record $9.1 billion, bringing total theft to $10 billion, with Binance accounting for most of the losses. The surge underscores ongoing security vulnerabilities across major digital asset platforms.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+          "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1"
         }
       ]
     },
@@ -44,37 +44,37 @@
       "id": "hacking",
       "title": "Hacking & Cyber",
       "emoji": "🛡️",
-      "headline": "At least 18 European banks restrict online services amid cyberattack surge",
+      "headline": "France takes state websites offline amid unprecedented wave of hacks",
       "items": [
         {
-          "title": "European banks limit online services as cyberattacks surge",
-          "summary": "At least 18 banks across six European countries restricted online services over the past two weeks following breaches or as a precaution against AI-enabled cyberattacks. The disruptions highlight growing operational risks to Europe's financial sector.",
+          "title": "France suspends key state websites following cyber intrusions",
+          "summary": "The French government took its tax website offline and suspended driver's license applications after suffering a cyber intrusion. Prime Minister Sébastien Lecornu warned that an unprecedented wave of cyberattacks is disrupting public services.",
           "source": "The Record",
-          "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+          "url": "https://therecord.media/france-cyberattacks-website-offline"
         },
         {
-          "title": "US agencies urge urgent encryption upgrades after AI discoveries",
-          "summary": "Following mathematical discoveries by AI labs, NIST moved up the deprecation of P-256 and Ed25519 algorithms by eight years to the end of 2027, while the NSA and CISA urged immediate action on three cryptographic systems. Organizations must accelerate post-quantum and cryptographic transitions to keep communications secure.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
-        },
-        {
-          "title": "CISA flags 8 actively exploited flaws in VMware, Trellix, and PaperCut",
-          "summary": "CISA added eight vulnerabilities affecting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities catalog due to active exploitation. Organizations using these enterprise systems face immediate risk of compromise without patching.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
-        },
-        {
-          "title": "26-year-old Linux glibc flaw gives local attackers root access",
-          "summary": "A 26-year-old local privilege escalation vulnerability in the GNU C Library (glibc) allows unprivileged local users to gain root access on default installations of major Linux distributions. Because glibc is foundational across Linux systems, the bug poses widespread infrastructure risk.",
+          "title": "Virginia declares state of emergency over AI-fueled cyberattacks",
+          "summary": "Governor Abigail Spanberger declared a state of emergency in response to escalating cyberattacks targeting state agencies. Officials noted that the ongoing threats against government systems are being fueled by artificial intelligence.",
           "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26406"
+          "url": "https://t.me/BleepingComputer/26416"
         },
         {
-          "title": "Apache Software Foundation discloses breach and resets credentials",
-          "summary": "The Apache Software Foundation revealed that attackers accessed internal systems and backups in an early December breach, prompting credential resets. Security incidents at major open-source foundations carry potential supply-chain risks for global software ecosystems.",
+          "title": "CISA orders urgent patching of actively exploited HaloPSA flaw",
+          "summary": "US cybersecurity agency CISA ordered federal agencies to patch CVE-2026-160777, a 9.3-severity flaw in HaloPSA, by January 3. Threat actors are already actively exploiting the vulnerability to compromise systems.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+        },
+        {
+          "title": "Vail Resorts breach exposes data of 8.9 million guests",
+          "summary": "Nearly 9 million email addresses and personal information from Vail Resorts were leaked after the Inception extortion gang published stolen data. The incident highlights continued data-theft and extortion risks facing consumer-facing companies.",
           "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26408"
+          "url": "https://t.me/BleepingComputer/26414"
+        },
+        {
+          "title": "Foxit confirms Admin Console breach affecting PDF SSO users",
+          "summary": "Foxit disclosed a coordinated attack that exploited a cross-tenant authorization flaw in its Admin Console following mass malicious sign-ins to PDF SSO apps. The company urged Microsoft Entra users to revoke application secrets to secure their accounts.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
         }
       ]
     },
@@ -82,37 +82,37 @@
       "id": "war",
       "title": "War & Conflict",
       "emoji": "⚔️",
-      "headline": "Iran warns it is 'locked and loaded' as Trump weighs major US strikes",
+      "headline": "Ukraine New Year truce holds unevenly amid prisoner swaps and strikes",
       "items": [
         {
-          "title": "Iran warns it is ready to respond as US weighs major strikes",
-          "summary": "Iran declared it is 'locked and loaded' following reports that U.S. President Donald Trump discussed resuming major combat operations against the country, pushing oil up over 6%. Renewed U.S. strikes risk sparking a broader military confrontation across the Middle East.",
-          "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Russia and Ukraine swap prisoners as New Year ceasefire holds",
-          "summary": "Russia and Ukraine exchanged hundreds more prisoners of war as a New Year truce scheduled to last until Jan. 1 appeared to hold after earlier deadly strikes. The temporary pause enables major prisoner swaps even as broader hostilities remain unresolved.",
+          "title": "Ukraine and Russia swap prisoners as New Year ceasefire frays",
+          "summary": "A 48-hour holiday truce largely held as Russia and Ukraine exchanged more prisoners, though both sides alleged violations and Ukraine reported three deaths on the first day. The limited pause underscores how fragile ceasefire efforts remain along the front.",
           "source": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Cuba vows defiance after US strikes as Americans urged to leave",
-          "summary": "Cuban President Miguel Díaz-Canel vowed never to surrender following U.S. airstrikes in Havana, while the U.S. embassy advised American citizens to consider departing the island. The standoff represents a sharp escalation in U.S.-Cuba military tensions.",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
-        },
-        {
-          "title": "Russia restoring WWII-era airfields near Estonian border",
-          "summary": "Estonian Defense Minister Martin Herem warned that Russia is moving to restore World War II-era airfields near the Estonian border and may be building Gulf of Finland naval and air infrastructure. Expanded Russian military staging near the Baltics raises security concerns for NATO's eastern flank.",
+          "title": "EU ban on Russian liquefied natural gas imports takes effect",
+          "summary": "The European Union's ban on Russian LNG imports took effect, cutting Moscow off from its largest market for the fuel. EU Energy Commissioner Dan Joergensen said the measure ends Russia's use of European energy dependence as leverage.",
           "source": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says/"
+          "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
         },
         {
-          "title": "Turkey confirms removal of Russian S-400 air-defense systems",
-          "summary": "Turkey's defense ministry announced that the Russian-made S-400 air-defense systems it purchased from Moscow have left the country. Removing the systems clears a key obstacle in Ankara's effort to rejoin the U.S. F-35 fighter jet program.",
-          "source": "Defense News",
-          "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/"
+          "title": "Trump says Iran strikes not imminent as Tehran warns it is ready",
+          "summary": "President Trump said no immediate strikes are planned against Iran despite reports he weighed military action, though he accused Tehran of misbehaving. Iran warned it is locked and loaded to confront any new aggression, keeping regional tensions high.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Cuba and US trade warnings following military strikes on Havana",
+          "summary": "Former Cuban leader Raúl Castro vowed Cubans will overcome all obstacles after US military strikes on Havana, while President Trump predicted the Castro family would leave. The statements signal continued confrontation and instability in US-Cuba relations.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+        },
+        {
+          "title": "Israeli strikes kill at least 13 Palestinians in Gaza on New Year",
+          "summary": "Rescuers reported that Israeli strikes killed 13 Palestinians in Gaza, continuing near-daily attacks into the start of 2027. The operations persist under Israeli Prime Minister Gadi Eisenkot's pledge to end Hamas rule.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
