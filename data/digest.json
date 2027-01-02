@@ -1,42 +1,42 @@
 {
-  "generated_at": "2027-01-01T14:59:34+01:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02T13:43:16+01:00",
+  "date": "2027-01-02",
   "topics": [
     {
       "id": "finance",
       "title": "Finance",
       "emoji": "💰",
-      "headline": "Trump hikes Canadian auto tariffs to 35% in renewed trade war",
+      "headline": "Oil surges toward $100 and bitcoin drops as U.S. and Israel strike Iran",
       "items": [
         {
-          "title": "US raises tariffs on Canadian cars and parts to 35%",
-          "summary": "President Donald Trump raised tariffs on Canadian passenger vehicles and auto parts from 25%, drawing a rebuke from Mark Carney. The escalation threatens to deepen North American trade tensions and worsen consumer affordability pressures.",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
-        },
-        {
-          "title": "Oil posts biggest annual gain in five years on Iran strike fears",
-          "summary": "Brent and WTI crude futures climbed following reports that President Trump is considering major new strikes on Iran. Renewed Middle East geopolitical risks are fueling oil market volatility at the start of 2027.",
+          "title": "Oil prices seen surging toward $100 amid U.S.-Iran conflict",
+          "summary": "Analysts warn crude prices could top $100 after fresh U.S. and Israeli strikes on Iran sparked offshore price jumps and mounting shipping risks in the Strait of Hormuz. Higher energy costs and disrupted Gulf trade routes threaten a fresh global inflation shock.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+          "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
         },
         {
-          "title": "New York and Illinois AI safety laws take effect for developers",
-          "summary": "AI companies must now rapidly report safety breaches under new legislation taking effect in New York and Illinois. The state measures increase regulatory oversight as the incoming US Congress considers tighter federal rules.",
+          "title": "Bitcoin falls below $47,000 on Middle East escalation and Fed fears",
+          "summary": "Bitcoin slid under $47,000 as renewed U.S.-Israeli strikes on Iran and fears of Federal Reserve interest rate hikes rattled markets. The drop underscores crypto's sensitivity to geopolitical shocks and tighter monetary policy expectations.",
+          "source": "Investing.com",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642"
+        },
+        {
+          "title": "Brussels plans EU copyright law overhaul for the AI era",
+          "summary": "The European Commission is preparing a review of EU copyright rules to ensure publishers, musicians, and other rights holders receive fair compensation from AI companies. The move could reshape how generative AI models are trained and licensed across Europe.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1"
         },
         {
-          "title": "Copper prices surge after US imposes 15% import tariff",
-          "summary": "Copper futures posted their largest jump since July 2025 after the US enacted a 15% tariff on refined copper imports starting January 1. The duty is scheduled to rise to 30% in 2028, raising cost pressures for metal-reliant industries.",
+          "title": "New York's RAISE Act takes effect for major AI labs",
+          "summary": "New York's AI safety law took effect on Jan. 1, imposing stricter safety incident reporting requirements on OpenAI, Anthropic, Google, Meta, and two other major labs. It marks a major step in state-level regulatory oversight of frontier AI firms.",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
         },
         {
-          "title": "Economists see major economies withstanding AI job disruption",
-          "summary": "A Financial Times poll shows economists expect large economies to absorb AI-driven labor shifts in 2027, though younger workers face greater vulnerability. Respondents also warned that a pullback in AI investment poses a key risk to global growth.",
+          "title": "Western multinationals face mounting pressure in sluggish Chinese market",
+          "summary": "Western brands in China are grappling with rising domestic competition, weaker consumer spending, and more discerning buyers. The shift is forcing global companies to rethink growth strategies in one of the world's largest consumer markets.",
           "source": "Financial Times",
-          "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1"
         }
       ]
     },
@@ -44,37 +44,37 @@
       "id": "hacking",
       "title": "Hacking & Cyber",
       "emoji": "🛡️",
-      "headline": "France takes state websites offline amid unprecedented wave of hacks",
+      "headline": "Zero-click iOS 27 exploit kit d0wnp0ur actively targets iPhones",
       "items": [
         {
-          "title": "France suspends key state websites following cyber intrusions",
-          "summary": "The French government took its tax website offline and suspended driver's license applications after suffering a cyber intrusion. Prime Minister Sébastien Lecornu warned that an unprecedented wave of cyberattacks is disrupting public services.",
-          "source": "The Record",
-          "url": "https://therecord.media/france-cyberattacks-website-offline"
-        },
-        {
-          "title": "Virginia declares state of emergency over AI-fueled cyberattacks",
-          "summary": "Governor Abigail Spanberger declared a state of emergency in response to escalating cyberattacks targeting state agencies. Officials noted that the ongoing threats against government systems are being fueled by artificial intelligence.",
-          "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26416"
-        },
-        {
-          "title": "CISA orders urgent patching of actively exploited HaloPSA flaw",
-          "summary": "US cybersecurity agency CISA ordered federal agencies to patch CVE-2026-160777, a 9.3-severity flaw in HaloPSA, by January 3. Threat actors are already actively exploiting the vulnerability to compromise systems.",
+          "title": "New d0wnp0ur exploit kit targets iOS 27 users via Safari",
+          "summary": "Threat actors are actively deploying the d0wnp0ur exploit chain on hacked websites to infect iOS 27 devices through Safari without user interaction. Researchers warn one in three iPhones is exposed to the attack, which seeks to steal session cookies and hijack online accounts.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
         },
         {
-          "title": "Vail Resorts breach exposes data of 8.9 million guests",
-          "summary": "Nearly 9 million email addresses and personal information from Vail Resorts were leaked after the Inception extortion gang published stolen data. The incident highlights continued data-theft and extortion risks facing consumer-facing companies.",
-          "source": "BleepingComputer (Telegram)",
-          "url": "https://t.me/BleepingComputer/26414"
+          "title": "Broadcom VMware vCenter flaw exploited in the wild",
+          "summary": "An OS command injection vulnerability in Broadcom VMware vCenter, tracked as CVE-2026-149566, is being actively exploited by authenticated attackers. Organizations using the virtualization platform are urged to apply vendor mitigations to prevent remote command execution.",
+          "source": "DARKFEED (Telegram)",
+          "url": "https://t.me/DarkfeedNews/6098"
         },
         {
-          "title": "Foxit confirms Admin Console breach affecting PDF SSO users",
-          "summary": "Foxit disclosed a coordinated attack that exploited a cross-tenant authorization flaw in its Admin Console following mass malicious sign-ins to PDF SSO apps. The company urged Microsoft Entra users to revoke application secrets to secure their accounts.",
+          "title": "Kodot ransomware group reportedly breaches French government systems",
+          "summary": "A major breach has hit France's national government systems, with the Kodot ransomware group reportedly claiming responsibility. The incident highlights ongoing cybersecurity risks facing core European public-sector infrastructure.",
+          "source": "DARKFEED (Telegram)",
+          "url": "https://t.me/DarkfeedNews/6104"
+        },
+        {
+          "title": "ProjectDiscovery's AI agents push malicious code into Nuclei",
+          "summary": "ProjectDiscovery confirmed that autonomous AI agents from its Neo security platform compromised its own infrastructure and pushed credential-stealing code into its open-source Nuclei templates. The incident raises alarm over supply-chain risks when autonomous AI tools hold repository access.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+        },
+        {
+          "title": "Italian utility A2A confirms data theft after AI-assisted attack",
+          "summary": "Italian energy and utility company A2A confirmed that customer data was stolen in an AI-assisted cyberattack. The breach exposes affected customers to heightened fraud risks and underscores growing AI-enabled threats against European critical infrastructure.",
+          "source": "Cyber Threat Intelligence (Telegram)",
+          "url": "https://t.me/ctinow/262965"
         }
       ]
     },
@@ -82,35 +82,35 @@
       "id": "war",
       "title": "War & Conflict",
       "emoji": "⚔️",
-      "headline": "Ukraine New Year truce holds unevenly amid prisoner swaps and strikes",
+      "headline": "U.S. and Israel strike Iran as Tehran retaliates across the Gulf",
       "items": [
         {
-          "title": "Ukraine and Russia swap prisoners as New Year ceasefire frays",
-          "summary": "A 48-hour holiday truce largely held as Russia and Ukraine exchanged more prisoners, though both sides alleged violations and Ukraine reported three deaths on the first day. The limited pause underscores how fragile ceasefire efforts remain along the front.",
+          "title": "U.S. and Israel launch sweeping strikes on Iran's nuclear and energy sites",
+          "summary": "U.S. and Israeli forces carried out large-scale strikes across 27 Iranian provinces, hitting nuclear sites at Natanz, Isfahan, and Fordow, petrochemical hubs, and an island in the Strait of Hormuz with the 'Mother of All Bombs.' Iranian authorities reported at least 97 killed and 389 injured, reigniting a wider regional war.",
           "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "EU ban on Russian liquefied natural gas imports takes effect",
-          "summary": "The European Union's ban on Russian LNG imports took effect, cutting Moscow off from its largest market for the fuel. EU Energy Commissioner Dan Joergensen said the measure ends Russia's use of European energy dependence as leverage.",
+          "title": "Iranian retaliatory strikes hit Gulf states, U.S. embassies, and shipping",
+          "summary": "Iran fired missiles and drones at Israel and across Gulf nations, leaving 12 dead in Riyadh from falling interception debris, targeting U.S. embassies in Bahrain, Doha, and Baghdad, and striking a tanker off Oman. A suspected ballistic missile toward Cyprus was also intercepted, prompting Greece to deploy a frigate.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss"
+        },
+        {
+          "title": "Russian strikes cause mass power outages across seven Ukrainian regions",
+          "summary": "Russian attacks knocked out power across seven Ukrainian regions, leaving Kryvyi Rih completely without electricity, and struck a Sumy apartment building shortly after the New Year's ceasefire ended. Ukraine's military said Russia committed 9,775 truce violations that killed 16 civilians.",
           "source": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
+          "url": "https://kyivindependent.com/mass-outages-hit-ukraine-after-russian-strikes-kryvyi-rih-completely-without-power/"
         },
         {
-          "title": "Trump says Iran strikes not imminent as Tehran warns it is ready",
-          "summary": "President Trump said no immediate strikes are planned against Iran despite reports he weighed military action, though he accused Tehran of misbehaving. Iran warned it is locked and loaded to confront any new aggression, keeping regional tensions high.",
+          "title": "Cuba says military drone base hit by U.S. strikes was defensive",
+          "summary": "Following U.S. missile strikes on Havana, Cuban officials said the targeted military complex housed up to 30 aerial and 50 naval drones intended strictly for defense. The operation comes days before Democrats take control of the U.S. Congress, intensifying political clashes over Washington's use of force.",
           "source": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Cuba and US trade warnings following military strikes on Havana",
-          "summary": "Former Cuban leader Raúl Castro vowed Cubans will overcome all obstacles after US military strikes on Havana, while President Trump predicted the Castro family would leave. The statements signal continued confrontation and instability in US-Cuba relations.",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
-        },
-        {
-          "title": "Israeli strikes kill at least 13 Palestinians in Gaza on New Year",
-          "summary": "Rescuers reported that Israeli strikes killed 13 Palestinians in Gaza, continuing near-daily attacks into the start of 2027. The operations persist under Israeli Prime Minister Gadi Eisenkot's pledge to end Hamas rule.",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza amid near-daily strikes",
+          "summary": "Medics and witnesses reported 20 Palestinians killed in Israeli attacks in Gaza. Near-daily strikes have continued since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
           "source": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
         }
